@@ -6,10 +6,7 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint src scripts --max-warnings=0",
-    "shots": "bun scripts/screenshots.ts",
-    "og": "bun scripts/og-images.ts",
-    "icons": "bun scripts/icons.ts"
+    "lint": "eslint src --max-warnings=0"
   },
   "dependencies": {
     "@tabler/icons-react": "^3.41.1",

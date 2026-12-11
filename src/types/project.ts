@@ -8,6 +8,8 @@ export type ProjectCoverVariant =
   | 'watchLog'
   | 'geosphere'
   | 'wayfare'
+  | 'keramat'
+  | 'padin'
 
 export type ProjectMeta = {
   id: string

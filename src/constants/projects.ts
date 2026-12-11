@@ -411,6 +411,90 @@ export const PROJECT_ENTRIES: Array<ProjectEntry> = [
       },
     },
   },
+  {
+    id: '7cc562a6-dc21-4b67-9fee-e12fa8e45a0e',
+    cover: 'keramat',
+    scope: 'client',
+    visibility: 'nda',
+    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'TanStack Query'],
+    copy: {
+      en: {
+        year: '2025–26',
+        title: 'Keramat — Retirement Services Portal',
+        category: 'Frontend / Public-sector services',
+        challenge:
+          'A national retirement-services portal for the Ministry of Defence and Armed Forces had to serve a non-technical audience under NDA, where most operational detail cannot be published.',
+        approach:
+          'Built the interface in React, TypeScript and Vite around clear, accessible service flows; project scope and technical specifics stay under NDA.',
+        outcome:
+          'The portal is in service for its member audience. This entry is deliberately limited to context and stack because of the NDA.',
+      },
+      de: {
+        year: '2025–26',
+        title: 'Keramat — Portal für Ruhestandsleistungen',
+        category: 'Frontend / Öffentliche Dienstleistungen',
+        challenge:
+          'Ein Portal für Ruhestandsleistungen des Verteidigungsministeriums und der Streitkräfte musste unter NDA ein nicht-technisches Publikum bedienen, während der Großteil der Betriebsdetails nicht veröffentlicht werden darf.',
+        approach:
+          'Umsetzung der Oberfläche mit React, TypeScript und Vite entlang klarer, barrierefreier Service-Flows; Umfang und technische Details bleiben unter NDA.',
+        outcome:
+          'Das Portal ist für seine Nutzergruppe im Einsatz. Dieser Eintrag beschränkt sich bewusst auf Kontext und Stack, weil das NDA keine weiteren Angaben erlaubt.',
+      },
+      fa: {
+        year: '۱۴۰۴–۰۵',
+        title: 'کرامت — سامانه خدمات بازنشستگان',
+        category: 'فرانت‌اند / خدمات عمومی',
+        challenge:
+          'سامانه خدمات بازنشستگان وزارت دفاع و نیروهای مسلح باید با رعایت NDA برای کاربران غیرفنی کار می‌کرد و بخش عمده جزئیات عملیاتی قابل انتشار نیست.',
+        approach:
+          'رابط را با React، TypeScript و Vite حول جریان‌های خدماتی روشن و در دسترس ساختم؛ دامنه و جزئیات فنی تحت NDA باقی می‌ماند.',
+        outcome:
+          'سامانه در دسترس مخاطبان خود قرار دارد. این ورودی عمداً به زمینه و پشته فناوری محدود شده است، چون NDA انتشار جزئیات بیشتر را اجازه نمی‌دهد.',
+      },
+    },
+  },
+  {
+    id: '008b2355-702e-4a0c-acdf-d127a5688fb1',
+    cover: 'padin',
+    scope: 'client',
+    visibility: 'nda',
+    stack: ['Angular', 'TypeScript', 'RxJS', 'PrimeNG', 'Monorepo'],
+    copy: {
+      en: {
+        year: '2025–26',
+        title: 'Padin — B2B Administration Platform',
+        category: 'Frontend / Enterprise B2B',
+        challenge:
+          'A B2B administration platform had to keep many business modules coherent inside one Angular monorepo, with teams owning separate areas.',
+        approach:
+          'Contributed module work within the shared design system and Angular workspace boundaries; operational data and client specifics stay under NDA.',
+        outcome:
+          'The platform ships as a multi-module Angular admin panel with a consistent shell. Details beyond that remain private.',
+      },
+      de: {
+        year: '2025–26',
+        title: 'Padin — B2B-Verwaltungsplattform',
+        category: 'Frontend / Enterprise B2B',
+        challenge:
+          'Eine B2B-Verwaltungsplattform musste viele Geschäftsmodule in einem Angular-Monorepo konsistent halten, während Teams getrennte Bereiche verantworten.',
+        approach:
+          'Mitarbeit an Modulen innerhalb des gemeinsamen Designsystems und der Angular-Workspace-Grenzen; Betriebsdaten und Kundenspezifika bleiben unter NDA.',
+        outcome:
+          'Die Plattform erscheint als mehrteiliges Angular-Admin-Panel mit einheitlicher Hülle. Darüber hinausgehende Details bleiben privat.',
+      },
+      fa: {
+        year: '۱۴۰۴–۰۵',
+        title: 'پادین — پنل مدیریت B2B',
+        category: 'فرانت‌اند / سازمانی B2B',
+        challenge:
+          'پنل مدیریت B2B باید چند ماژول کسب‌وکار را در یک monorepo Angular منسجم نگه می‌داشت، با مالکیت جداگانه برای هر حوزه.',
+        approach:
+          'در توسعه ماژول‌ها داخل design system مشترک و مرزهای workspace آنگولار مشارکت کردم؛ داده‌های عملیاتی و جزئیات مشتری تحت NDA می‌ماند.',
+        outcome:
+          'پنل به‌صورت یک ادمین‌پنل Angular چندماژولی با پوسته یکدست تحویل شده است؛ جزئیات بیشتر خصوصی می‌ماند.',
+      },
+    },
+  },
 ]
 
 const localizedProjects = (locale: Locale): Array<Project> =>

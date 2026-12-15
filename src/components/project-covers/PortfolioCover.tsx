@@ -62,7 +62,7 @@ export const PortfolioCover: FC<CoverProps> = ({ svgId }) => (
       opacity="0.45"
       textAnchor="end"
     >
-      C—06
+      C—03
     </text>
   </svg>
 )

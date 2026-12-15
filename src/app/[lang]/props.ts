@@ -1,4 +1,5 @@
 import type { Dictionary } from '@/types/dictionary'
+import { Experience } from '@/types/experience'
 import { Project } from '@/types/project'
 import { MotionValue } from 'motion/react'
 import { Locale } from './dictionaries'
@@ -27,6 +28,11 @@ export type SelectedWorkProps = {
   lang: Locale
   dictionary: Dictionary['selectedWork']
   projects: Array<Project>
+}
+
+export type ExperienceProps = {
+  dictionary: Dictionary['experience']
+  entries: Array<Experience>
 }
 
 export type LabProps = {

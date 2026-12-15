@@ -1,5 +1,6 @@
 'use client'
 
+import { EXPERIENCE } from '@/constants/experience'
 import { PROJECTS } from '@/constants/projects'
 import { useScroll } from 'motion/react'
 import { FC, useRef } from 'react'
@@ -7,6 +8,7 @@ import { HomeProps } from '../props'
 import { Approach } from './Approach'
 import { Capabilities } from './Capabilities'
 import { ContactFooter } from './ContactFooter'
+import { Experience } from './Experience'
 import { Hero } from './Hero'
 import { Lab } from './Lab'
 import { SelectedWork } from './SelectedWork'
@@ -34,6 +36,7 @@ const Home: FC<HomeProps> = ({ lang, dictionary }) => {
         <Hero lang={lang} dictionary={dictionary.hero} scrollYProgress={scrollYProgress} />
         <Capabilities dictionary={dictionary.capabilities} />
         <SelectedWork lang={lang} dictionary={dictionary.selectedWork} projects={PROJECTS[lang]} />
+        <Experience dictionary={dictionary.experience} entries={EXPERIENCE[lang]} />
         <Lab dictionary={dictionary.lab} />
         <Approach dictionary={dictionary.approach} />
       </main>

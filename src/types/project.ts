@@ -1,15 +1,10 @@
 export type ProjectCoverVariant =
   | 'books'
   | 'art'
-  | 'fleet'
-  | 'learning'
-  | 'commerce'
   | 'portfolio'
   | 'watchLog'
   | 'geosphere'
   | 'wayfare'
-  | 'keramat'
-  | 'padin'
 
 export type ProjectMeta = {
   id: string

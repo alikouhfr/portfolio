@@ -205,7 +205,7 @@ export const GeosphereCover: FC<CoverProps> = ({ svgId }) => (
       opacity="0.5"
       textAnchor="end"
     >
-      C—08
+      C—05
     </text>
   </svg>
 )

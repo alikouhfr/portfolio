@@ -16,9 +16,10 @@ export const SiteNav: FC<NavProps> = ({ lang, dictionary }) => {
   const links = [
     { id: 'capabilities', code: '01', label: dictionary.capabilities },
     { id: 'work', code: '02', label: dictionary.work },
-    { id: 'lab', code: '03', label: dictionary.lab },
-    { id: 'approach', code: '04', label: dictionary.approach },
-    { id: 'contact', code: '05', label: dictionary.contact },
+    { id: 'experience', code: '03', label: dictionary.experience },
+    { id: 'lab', code: '04', label: dictionary.lab },
+    { id: 'approach', code: '05', label: dictionary.approach },
+    { id: 'contact', code: '06', label: dictionary.contact },
   ]
 
   useEffect(() => {
@@ -31,7 +32,7 @@ export const SiteNav: FC<NavProps> = ({ lang, dictionary }) => {
       { rootMargin: '-40% 0px -55% 0px' }
     )
 
-    ;['capabilities', 'work', 'lab', 'approach', 'contact'].forEach((id) => {
+    ;['capabilities', 'work', 'experience', 'lab', 'approach', 'contact'].forEach((id) => {
       const element = document.getElementById(id)
       if (element) observer.observe(element)
     })

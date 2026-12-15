@@ -175,7 +175,7 @@ export const WayfareCover: FC<CoverProps> = ({ svgId }) => (
       opacity="0.8"
       textAnchor="end"
     >
-      C—09
+      C—06
     </text>
   </svg>
 )

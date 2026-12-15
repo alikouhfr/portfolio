@@ -4,6 +4,7 @@
     "role": "Frontend-Entwickler",
     "capabilities": "Kompetenzen",
     "work": "Arbeiten",
+    "experience": "Erfahrung",
     "lab": "Labor",
     "approach": "Über mich",
     "contact": "Kontakt",
@@ -87,9 +88,9 @@
   "selectedWork": {
     "eyebrow": "02 / Frontend-Arbeiten",
     "heading": "Ausgewählte Frontend-Arbeiten",
-    "desc": "Jedes Projekt ist wie ein architektonisches Briefing aufgebaut: erst die Herausforderung, dann das Vorgehen, zuletzt das Ergebnis. Elf produktionsreife Frontend-Projekte, entwickelt und veröffentlicht.",
-    "count": "11 Projekte",
-    "note": "Alle Projekte stammen aus realer Frontend-Produktionsarbeit.",
+    "desc": "Jedes Projekt ist wie ein architektonisches Briefing aufgebaut: erst die Herausforderung, dann das Vorgehen, zuletzt das Ergebnis. Sechs Frontend-Projekte außerhalb von Anstellungen — unabhängige Kundenarbeit und eigene Produkte.",
+    "count": "06 Projekte",
+    "note": "Unabhängige Kunden- und Eigenprojekte. Arbeit für Unternehmen steht unter Erfahrung.",
     "labels": {
       "challenge": "Herausforderung",
       "approach": "Vorgehen",
@@ -105,8 +106,24 @@
       "nda": "NDA"
     }
   },
+  "experience": {
+    "eyebrow": "03 / Berufserfahrung",
+    "heading": "Beruflicher Werdegang",
+    "count": "03 Unternehmen",
+    "desc": "Die Unternehmen, in denen ich gearbeitet habe, als Verzeichnis gelesen: Zeitraum, Rolle und die dort gelieferte Frontend-Arbeit. Was für einen Arbeitgeber entstand, steht hier — nicht unter den ausgewählten Arbeiten.",
+    "note": "Arbeit für Unternehmen steht hier; unter den ausgewählten Arbeiten stehen nur Projekte außerhalb dieser Firmen.",
+    "labels": {
+      "plate": "Blatt",
+      "period": "Zeitraum",
+      "organisation": "Organisation",
+      "work": "Gelieferte Arbeit",
+      "current": "Aktuell",
+      "underNda": "Vertraulich",
+      "cancelled": "Abgebrochen"
+    }
+  },
   "lab": {
-    "eyebrow": "03 / Frontend-Experimente",
+    "eyebrow": "04 / Frontend-Experimente",
     "heading": "Das Labor",
     "count": "02 Experimente",
     "desc": "Was ich gerade im Frontend lerne, ausprobiere und neu aufbaue — keine fertigen Produkte, sondern laufende Experimente.",
@@ -130,7 +147,7 @@
     "note": "Forschungsnotizbuch — 2026"
   },
   "approach": {
-    "eyebrow": "04 / Über mich & Arbeitsweise",
+    "eyebrow": "05 / Über mich & Arbeitsweise",
     "heading": "Frontend-Entwicklung, geprägt von Architektur.",
     "lead": "Ich bin Frontend-Entwickler mit einem Hintergrund in Architekturingenieurwesen. Ich baue React-Systeme so, wie ich Strukturen zu lesen lernte: Spannweite reduzieren, den Lastpfad sichtbar halten, Ausgänge offensichtlich machen. Das Ergebnis sind Interfaces, die schnell, barrierefrei und strukturell belastbar sind.",
     "facts": [
@@ -177,10 +194,10 @@
     ],
     "signature": "Struktur vor Oberfläche.",
     "signatureNote": "Ali Kouhfar — Karaj, 2026",
-    "sectionNote": "Abschnitt 04 — Lastpfade / Raster / Wegeführung"
+    "sectionNote": "Abschnitt 05 — Lastpfade / Raster / Wegeführung"
   },
   "contact": {
-    "eyebrow": "05 / Kontakt",
+    "eyebrow": "06 / Kontakt",
     "heading": "Bauen wir etwas, das trägt.",
     "whoami": "whoami",
     "whoamiValue": "Frontend-Entwickler · React · Next.js · TypeScript",

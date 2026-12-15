@@ -107,7 +107,7 @@ export const WatchLogCover: FC<CoverProps> = ({ svgId }) => (
       opacity="0.5"
       textAnchor="end"
     >
-      C—07
+      C—04
     </text>
   </svg>
 )

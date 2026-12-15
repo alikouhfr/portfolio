@@ -4,6 +4,7 @@
     "role": "Frontend Developer",
     "capabilities": "Capabilities",
     "work": "Work",
+    "experience": "Experience",
     "lab": "Lab",
     "approach": "About",
     "contact": "Contact",
@@ -87,9 +88,9 @@
   "selectedWork": {
     "eyebrow": "02 / Frontend work",
     "heading": "Selected Frontend Work",
-    "desc": "Each project is structured like an architectural brief: challenge first, approach second, outcome last. Eleven production frontend projects, built and shipped.",
-    "count": "11 projects",
-    "note": "All projects come from production frontend work.",
+    "desc": "Each project is structured like an architectural brief: challenge first, approach second, outcome last. Six frontend projects built outside company engagements — independent client work and products of my own.",
+    "count": "06 projects",
+    "note": "Independent client and personal work. Company work is filed under experience.",
     "labels": {
       "challenge": "Challenge",
       "approach": "Approach",
@@ -105,8 +106,24 @@
       "nda": "NDA"
     }
   },
+  "experience": {
+    "eyebrow": "03 / Work experience",
+    "heading": "Employment Record",
+    "count": "03 companies",
+    "desc": "The companies I have worked for, read as a schedule: the period, the role, and the frontend work delivered in each. Anything produced for an employer is filed here rather than in Selected Work.",
+    "note": "Company work is filed here; Selected Work holds only projects built outside these companies.",
+    "labels": {
+      "plate": "Plate",
+      "period": "Period",
+      "organisation": "Organisation",
+      "work": "Delivered work",
+      "current": "Current",
+      "underNda": "Under NDA",
+      "cancelled": "Cancelled"
+    }
+  },
   "lab": {
-    "eyebrow": "03 / Frontend experiments",
+    "eyebrow": "04 / Frontend experiments",
     "heading": "The Lab",
     "count": "02 experiments",
     "desc": "What I’m learning, testing, and rebuilding in frontend right now — not finished products, just active experiments.",
@@ -130,7 +147,7 @@
     "note": "Research notebook — 2026"
   },
   "approach": {
-    "eyebrow": "04 / About & approach",
+    "eyebrow": "05 / About & approach",
     "heading": "Frontend engineering, shaped by architecture.",
     "lead": "I’m a frontend developer with a background in architectural engineering. I build React systems the way I was taught to read structures: reduce the span, make the load path visible, keep the exits obvious. The result is interfaces that are fast, accessible, and structurally sound.",
     "facts": [
@@ -177,10 +194,10 @@
     ],
     "signature": "Structure before surface.",
     "signatureNote": "Ali Kouhfar — Karaj, 2026",
-    "sectionNote": "Section 04 — Load paths / Grids / Circulation"
+    "sectionNote": "Section 05 — Load paths / Grids / Circulation"
   },
   "contact": {
-    "eyebrow": "05 / Contact",
+    "eyebrow": "06 / Contact",
     "heading": "Let’s build something that lasts.",
     "whoami": "whoami",
     "whoamiValue": "Frontend developer · React · Next.js · TypeScript",

@@ -2,12 +2,7 @@ import type { ProjectCoverVariant } from '@/types/project'
 import { FC } from 'react'
 import { ArtCover } from './ArtCover'
 import { BooksCover } from './BooksCover'
-import { CommerceCover } from './CommerceCover'
-import { FleetCover } from './FleetCover'
 import { GeosphereCover } from './GeosphereCover'
-import { KeramatCover } from './KeramatCover'
-import { LearningCover } from './LearningCover'
-import { PadinCover } from './PadinCover'
 import { PortfolioCover } from './PortfolioCover'
 import type { CoverProps } from './types'
 import { WatchLogCover } from './WatchLogCover'
@@ -16,15 +11,10 @@ import { WayfareCover } from './WayfareCover'
 const COVERS: Record<ProjectCoverVariant, FC<CoverProps>> = {
   books: BooksCover,
   art: ArtCover,
-  fleet: FleetCover,
-  learning: LearningCover,
-  commerce: CommerceCover,
   portfolio: PortfolioCover,
   watchLog: WatchLogCover,
   geosphere: GeosphereCover,
   wayfare: WayfareCover,
-  keramat: KeramatCover,
-  padin: PadinCover,
 }
 
 type ProjectCoverProps = {

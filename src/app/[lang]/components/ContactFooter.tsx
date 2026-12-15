@@ -33,6 +33,7 @@ export const ContactFooter: FC<ContactProps> = ({ dictionary, nav }) => {
   const indexLinks = [
     { label: nav.capabilities, href: '#capabilities' },
     { label: nav.work, href: '#work' },
+    { label: nav.experience, href: '#experience' },
     { label: nav.lab, href: '#lab' },
     { label: nav.approach, href: '#approach' },
   ]

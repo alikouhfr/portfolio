@@ -1,0 +1,25 @@
+{
+  "name": "Ali Kouhfar",
+  "role": "Frontend Developer",
+  "locales": ["en", "de", "fa"],
+  "defaultLocale": "en",
+  "siteUrl": "https://alikouhfar.runflare.run",
+  "email": "alikouhfr@gmail.com",
+  "structuredDataEmail": "hello@alikouhfar.com",
+  "github": "https://github.com/alikouhfar-work",
+  "linkedin": "https://linkedin.com/in/alikouhfar",
+  "city": "Karaj",
+  "country": "IR",
+  "timeZone": "Asia/Tehran",
+  "keywords": [
+    "Ali Kouhfar",
+    "portfolio",
+    "frontend developer",
+    "frontend engineer",
+    "React developer",
+    "Next.js",
+    "TypeScript",
+    "architectural engineering",
+    "spatial systems"
+  ]
+}

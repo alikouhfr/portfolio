@@ -1,0 +1,69 @@
+.action {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-block-size: 48px;
+  padding: 0.95rem 1.35rem;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: var(--btn-fg);
+  isolation: isolate;
+}
+
+.face {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--btn-bg);
+  clip-path: polygon(0 0, calc(100% - var(--chamfer)) 0, 100% var(--chamfer), 100% 100%, 0 100%);
+  transition: background var(--dur) var(--ease-out);
+}
+
+.action:hover .face {
+  background: var(--btn-bg-hover);
+}
+
+:global(html[dir='rtl']) .face {
+  clip-path: polygon(var(--chamfer) 0, 100% 0, 100% 100%, 0 100%, 0 var(--chamfer));
+}
+
+.ghost {
+  color: var(--fg);
+}
+
+.ghost .face {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--ghost-border);
+}
+
+.ghost:hover .face {
+  background: color-mix(in oklab, var(--fg) 9%, transparent);
+}
+
+.text {
+  position: relative;
+}
+
+.arrow {
+  flex: none;
+  transition: transform 320ms var(--ease-out);
+}
+
+.action:hover .arrow {
+  transform: translateX(4px);
+}
+
+:global(html[lang='fa']) .action {
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 0.92rem;
+}
+
+:global(html[dir='rtl']) .action:hover .arrow {
+  transform: scaleX(-1) translateX(4px);
+}

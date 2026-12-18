@@ -1,0 +1,95 @@
+.svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.structure {
+  fill: none;
+  stroke: var(--girih-line, var(--c-lapis-bright));
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  opacity: 0.8;
+}
+
+.line {
+  fill: none;
+}
+
+.ring {
+  fill: none;
+  stroke: var(--c-turquoise);
+  stroke-width: 1.4;
+  vector-effect: non-scaling-stroke;
+  opacity: 0.9;
+}
+
+.ringInner {
+  fill: none;
+  stroke: var(--c-lapis-bright);
+  stroke-width: 0.9;
+  vector-effect: non-scaling-stroke;
+  opacity: 0.5;
+}
+
+.fill {
+  opacity: 0.24;
+}
+
+.lapis {
+  fill: var(--c-lapis-bright);
+}
+
+.turquoise {
+  fill: var(--c-turquoise);
+}
+
+.saffron {
+  fill: var(--c-saffron);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .anim .line {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: girihDraw 1s var(--ease-out) both;
+    animation-delay: calc(var(--d) + 0.12s);
+  }
+
+  .anim .fill {
+    opacity: 0;
+    animation: girihFill 0.9s var(--ease-out) both;
+    animation-delay: calc(var(--f) + 0.1s);
+  }
+
+  .anim .ring,
+  .anim .ringInner {
+    animation: girihRing 1.1s var(--ease-out) both;
+    animation-delay: 0.05s;
+  }
+}
+
+@keyframes girihDraw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes girihFill {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 0.24;
+  }
+}
+
+@keyframes girihRing {
+  from {
+    opacity: 0;
+  }
+}

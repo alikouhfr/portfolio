@@ -1,0 +1,443 @@
+.rail {
+  position: fixed;
+  inset-block: 0;
+  inset-inline-start: 0;
+  z-index: 40;
+  inline-size: var(--rail-w);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem 0 1.2rem;
+  background: var(--c-night-950);
+  border-inline-end: 1px solid rgba(242, 237, 225, 0.12);
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 0.3rem;
+  color: var(--c-bone);
+}
+
+.star {
+  inline-size: 26px;
+  block-size: 26px;
+  color: var(--c-saffron);
+}
+
+.brandName {
+  display: block;
+  max-inline-size: 66px;
+  font-family: var(--font-display);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  line-height: 1.5;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--c-bone);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+}
+
+.railLink {
+  position: relative;
+  display: grid;
+  place-items: center;
+  inline-size: 46px;
+  block-size: 44px;
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--c-slate);
+  transition: color var(--dur) var(--ease-out);
+}
+
+.railLink:hover {
+  color: var(--c-bone);
+}
+
+.railLink[aria-current] {
+  color: var(--c-saffron);
+}
+
+.railLink[aria-current]::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: -14px;
+  inset-block-start: 50%;
+  translate: 0 -50%;
+  inline-size: 7px;
+  block-size: 7px;
+  background: var(--c-saffron);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.tip {
+  position: absolute;
+  inset-inline-start: calc(100% + 16px);
+  inset-block-start: 50%;
+  translate: 0 -50%;
+  z-index: 6;
+  padding: 0.45rem 0.6rem;
+  background: var(--c-night-950);
+  border: 1px solid rgba(242, 237, 225, 0.2);
+  color: var(--c-bone);
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur) var(--ease-out);
+}
+
+.railLink:hover .tip,
+.railLink:focus-visible .tip {
+  opacity: 1;
+}
+
+.railFoot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.locales {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+}
+
+.locale {
+  display: grid;
+  place-items: center;
+  min-inline-size: 40px;
+  min-block-size: 34px;
+  font-family: var(--font-display);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--c-slate);
+  transition: color var(--dur) var(--ease-out);
+}
+
+.locale:hover {
+  color: var(--c-bone);
+}
+
+.locale[aria-current] {
+  color: var(--c-saffron);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.35em;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+}
+
+.dot {
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: 50%;
+  background: var(--c-saffron);
+  flex: none;
+}
+
+.bar {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 40;
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  block-size: var(--bar-h);
+  padding-inline: 1.1rem;
+  background: var(--c-night-950);
+  border-block-end: 1px solid rgba(242, 237, 225, 0.12);
+}
+
+.barBrand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-block-size: 44px;
+  color: var(--c-bone);
+}
+
+.barStar {
+  inline-size: 20px;
+  block-size: 20px;
+  color: var(--c-saffron);
+}
+
+.barName {
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-block-size: 44px;
+  padding: 0 0.2rem;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--c-bone);
+}
+
+.menuIcon {
+  position: relative;
+  inline-size: 16px;
+  block-size: 11px;
+}
+
+.menuIcon::before,
+.menuIcon::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  block-size: 1.5px;
+  background: currentColor;
+}
+
+.menuIcon::before {
+  inset-block-start: 0;
+}
+
+.menuIcon::after {
+  inset-block-end: 0;
+}
+
+.dialog {
+  position: fixed;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  max-inline-size: none;
+  max-block-size: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: var(--c-night-950);
+  color: var(--c-bone);
+}
+
+.dialog::backdrop {
+  background: rgba(11, 21, 36, 0.72);
+}
+
+.dialogInner {
+  display: flex;
+  flex-direction: column;
+  block-size: 100%;
+  gap: 1.25rem;
+  padding: 1rem 1.15rem max(1.5rem, env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.dialogTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.dialogTitle {
+  color: var(--c-mist);
+}
+
+.closeButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-block-size: 44px;
+  padding-inline: 0.3rem;
+  font-family: var(--font-display);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--c-bone);
+}
+
+.closeMark {
+  position: relative;
+  inline-size: 14px;
+  block-size: 14px;
+}
+
+.closeMark::before,
+.closeMark::after {
+  content: '';
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 0;
+  inline-size: 100%;
+  block-size: 1.5px;
+  background: currentColor;
+}
+
+.closeMark::before {
+  rotate: 45deg;
+}
+
+.closeMark::after {
+  rotate: -45deg;
+}
+
+.dialogNav {
+  display: flex;
+  flex-direction: column;
+  border-block-start: 1px solid rgba(242, 237, 225, 0.14);
+}
+
+.dialogLink {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9rem;
+  padding-block: 0.9rem;
+  border-block-end: 1px solid rgba(242, 237, 225, 0.14);
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 6.4vw, 2.1rem);
+  font-weight: 700;
+  font-stretch: 110%;
+  letter-spacing: -0.015em;
+  line-height: 1.05;
+  transition: color var(--dur) var(--ease-out);
+}
+
+.dialogLink:hover {
+  color: var(--c-saffron);
+}
+
+.dialogNum {
+  flex: none;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--c-saffron);
+}
+
+.dialogFoot {
+  margin-block-start: auto;
+  display: grid;
+  gap: 0.9rem;
+  padding-block-start: 1.25rem;
+}
+
+.dialogLocales {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.dialogLocale {
+  display: inline-grid;
+  place-items: center;
+  min-block-size: 40px;
+  padding-inline: 0.85rem;
+  border: 1px solid rgba(242, 237, 225, 0.22);
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--c-mist);
+}
+
+.dialogLocale[aria-current] {
+  background: var(--c-saffron);
+  border-color: var(--c-saffron);
+  color: var(--c-night-900);
+}
+
+.dialogStatus {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-mist);
+}
+
+.dialogEmail {
+  inline-size: fit-content;
+  padding-block-end: 0.2rem;
+  border-block-end: 1px solid rgba(242, 237, 225, 0.3);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--c-bone);
+}
+
+@media (min-width: 1080px) {
+  .rail {
+    display: flex;
+  }
+}
+
+@media (max-width: 1079px) {
+  .bar {
+    display: flex;
+  }
+}
+
+:global(html.menuOpen) {
+  overflow: hidden;
+}
+
+:global(html[lang='fa']) .railLink,
+:global(html[lang='fa']) .barName,
+:global(html[lang='fa']) .menuButton,
+:global(html[lang='fa']) .dialogTitle,
+:global(html[lang='fa']) .closeButton,
+:global(html[lang='fa']) .dialogNum,
+:global(html[lang='fa']) .dialogLocale,
+:global(html[lang='fa']) .dialogStatus,
+:global(html[lang='fa']) .tip,
+:global(html[lang='fa']) .brandName {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+:global(html[lang='fa']) .dialogLink {
+  letter-spacing: 0;
+  font-size: clamp(1.35rem, 5.4vw, 1.8rem);
+  line-height: 1.5;
+}
+
+:global(html[lang='fa']) .dialogNum {
+  font-size: 0.72rem;
+}

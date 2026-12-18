@@ -1,7 +1,8 @@
-import { LOCALES, SITE_URL } from '@/config/site'
 import type { Metadata, Viewport } from 'next'
-import { FC } from 'react'
-import { inter, jetbrainsMono, peyda } from '../../fonts'
+import type { ReactNode } from 'react'
+import { LOCALES, OG_LOCALES, SITE_KEYWORDS, SITE_NAME, SITE_URL } from '@/config/site'
+import type { Locale } from '@/types/content'
+import type { PageProps } from '@/types/props'
 import '../globals.css'
 
 export const generateStaticParams = () => LOCALES.map((lang) => ({ lang }))
@@ -11,42 +12,35 @@ export const metadata: Metadata = {
   title: 'Frontend Developer — Ali Kouhfar',
   description:
     'Ali Kouhfar is a frontend developer building production interfaces with React, Next.js, and TypeScript. An architectural engineering background informs his approach to structure, accessibility, and spatial systems.',
-  keywords: [
-    'Ali Kouhfar',
-    'portfolio',
-    'frontend developer',
-    'frontend engineer',
-    'React developer',
-    'Next.js',
-    'TypeScript',
-    'architectural engineering',
-    'spatial systems',
-  ],
-  authors: [{ name: 'Ali Kouhfar' }],
+  keywords: SITE_KEYWORDS,
+  authors: [{ name: SITE_NAME }],
   openGraph: {
     title: 'Frontend Developer — Ali Kouhfar',
     description:
       'Frontend developer building production interfaces with React, Next.js, and TypeScript — shaped by an architectural engineering background.',
     type: 'website',
+    locale: OG_LOCALES.en,
   },
 }
 
 export const viewport: Viewport = {
-  themeColor: '#16181D',
+  themeColor: '#0f1b30',
+  colorScheme: 'dark',
 }
 
-const LocaleLayout: FC<LayoutProps<'/[lang]'>> = async ({ children, params }) => {
-  const { lang } = await params
+export type LocaleLayoutProps = {
+  children: ReactNode
+  params: PageProps['params']
+}
 
-  const htmlClass = `${inter.variable} ${jetbrainsMono.variable} ${lang === 'fa' ? peyda.variable : ''}`
+const LocaleLayout = async ({ children, params }: LocaleLayoutProps) => {
+  const { lang } = await params
+  const locale: Locale = LOCALES.includes(lang as Locale) ? (lang as Locale) : 'en'
+  const persian = locale === 'fa'
 
   return (
-    <html lang={lang} dir={lang === 'fa' ? 'rtl' : 'ltr'} className={htmlClass}>
-      <body
-        className={`${lang === 'fa' ? 'font-peyda' : 'font-technical'} bg-obsidian text-paper antialiased`}
-      >
-        {children}
-      </body>
+    <html lang={locale} dir={persian ? 'rtl' : 'ltr'}>
+      <body>{children}</body>
     </html>
   )
 }

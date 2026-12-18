@@ -1,0 +1,80 @@
+{
+  "en": {
+    "index": "Index",
+    "language": "Language",
+    "close": "Close",
+    "portraitAlt": "Ali Kouhfar standing at the shoreline under an overcast sky.",
+    "globe": {
+      "kicker": "Inside GeoSphere",
+      "title": "One country, two views",
+      "body": "A working slice of GeoSphere: pick a country from the dataset and it stays selected as you switch between the flat map and the globe.",
+      "countries": "Countries",
+      "drag": "Drag to turn · arrow keys nudge",
+      "viewLabel": "View",
+      "viewFlat": "Flat",
+      "viewGlobe": "Globe",
+      "capital": "Capital",
+      "region": "Region",
+      "population": "Population",
+      "area": "Area",
+      "neighbours": "Neighbours",
+      "source": "Boundaries from GeoSphere’s country dataset, simplified for the web.",
+      "fallback": "The 3D view needs WebGL; the flat map is shown instead.",
+      "stillAlt": "Orthographic globe with country boundaries",
+      "mapAlt": "Flat world map with country boundaries",
+      "selected": "Selected"
+    }
+  },
+  "de": {
+    "index": "Index",
+    "language": "Sprache",
+    "close": "Schließen",
+    "portraitAlt": "Ali Kouhfar am Ufer unter einem bedeckten Himmel.",
+    "globe": {
+      "kicker": "Aus GeoSphere",
+      "title": "Ein Land, zwei Ansichten",
+      "body": "Ein Ausschnitt aus GeoSphere: Wählen Sie ein Land aus dem Datensatz; die Auswahl bleibt beim Wechsel zwischen flacher Karte und Globus erhalten.",
+      "countries": "Länder",
+      "drag": "Ziehen zum Drehen · Pfeiltasten drehen weiter",
+      "viewLabel": "Ansicht",
+      "viewFlat": "Flach",
+      "viewGlobe": "Globus",
+      "capital": "Hauptstadt",
+      "region": "Region",
+      "population": "Bevölkerung",
+      "area": "Fläche",
+      "neighbours": "Nachbarn",
+      "source": "Grenzen aus dem GeoSphere-Länderdatensatz, für das Web vereinfacht.",
+      "fallback": "Die 3D-Ansicht benötigt WebGL; stattdessen wird die flache Karte gezeigt.",
+      "stillAlt": "Orthografischer Globus mit Ländergrenzen",
+      "mapAlt": "Flache Weltkarte mit Ländergrenzen",
+      "selected": "Ausgewählt"
+    }
+  },
+  "fa": {
+    "index": "فهرست",
+    "language": "زبان",
+    "close": "بستن",
+    "portraitAlt": "علی کوه‌فر کنار ساحل، زیر آسمانی ابری.",
+    "globe": {
+      "kicker": "از دل ژئوسفر",
+      "title": "یک کشور، دو نما",
+      "body": "برشی کارا از ژئوسفر: کشوری را از داده انتخاب کنید؛ هنگام جابه‌جایی میان نقشه تخت و کره، همان انتخاب می‌ماند.",
+      "countries": "کشورها",
+      "drag": "برای چرخش بکشید · کلیدهای جهت هم می‌چرخانند",
+      "viewLabel": "نما",
+      "viewFlat": "تخت",
+      "viewGlobe": "کره",
+      "capital": "پایتخت",
+      "region": "منطقه",
+      "population": "جمعیت",
+      "area": "مساحت",
+      "neighbours": "همسایه‌ها",
+      "source": "مرزها از داده کشورهای ژئوسفر، برای وب ساده‌سازی شده.",
+      "fallback": "نمای سه‌بعدی به WebGL نیاز دارد؛ به‌جایش نقشه تخت نمایش داده می‌شود.",
+      "stillAlt": "کره اورتوگرافیک با مرز کشورها",
+      "mapAlt": "نقشه تخت جهان با مرز کشورها",
+      "selected": "انتخاب‌شده"
+    }
+  }
+}

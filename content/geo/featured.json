@@ -1,0 +1,130 @@
+{
+  "source": "GeoSphere country dataset (REST Countries v5 facts, Natural Earth boundaries)",
+  "countries": [
+    {
+      "code": "IRN",
+      "name": {
+        "en": "Iran",
+        "de": "Iran",
+        "fa": "ایران"
+      },
+      "capital": {
+        "en": "Tehran",
+        "de": "Teheran",
+        "fa": "تهران"
+      },
+      "region": {
+        "en": "Asia",
+        "de": "Asien",
+        "fa": "آسیا"
+      },
+      "population": 87134000,
+      "area": 1648195,
+      "borders": 7,
+      "centroid": [
+        52.8,
+        33.38
+      ]
+    },
+    {
+      "code": "DEU",
+      "name": {
+        "en": "Germany",
+        "de": "Deutschland",
+        "fa": "آلمان"
+      },
+      "capital": {
+        "en": "Berlin",
+        "de": "Berlin",
+        "fa": "برلین"
+      },
+      "region": {
+        "en": "Europe",
+        "de": "Europa",
+        "fa": "اروپا"
+      },
+      "population": 83298787,
+      "area": 357114,
+      "borders": 9,
+      "centroid": [
+        10.36,
+        51.65
+      ]
+    },
+    {
+      "code": "JPN",
+      "name": {
+        "en": "Japan",
+        "de": "Japan",
+        "fa": "ژاپن"
+      },
+      "capital": {
+        "en": "Tokyo",
+        "de": "Tokio",
+        "fa": "توکیو"
+      },
+      "region": {
+        "en": "Asia",
+        "de": "Asien",
+        "fa": "آسیا"
+      },
+      "population": 122650000,
+      "area": 377930,
+      "borders": 0,
+      "centroid": [
+        137.56,
+        36.67
+      ]
+    },
+    {
+      "code": "BRA",
+      "name": {
+        "en": "Brazil",
+        "de": "Brasilien",
+        "fa": "برزیل"
+      },
+      "capital": {
+        "en": "Brasília",
+        "de": "Brasília",
+        "fa": "برازیلیا"
+      },
+      "region": {
+        "en": "Americas",
+        "de": "Amerika",
+        "fa": "قاره آمریکا"
+      },
+      "population": 214211951,
+      "area": 8515767,
+      "borders": 10,
+      "centroid": [
+        -52.34,
+        -10.88
+      ]
+    },
+    {
+      "code": "ZAF",
+      "name": {
+        "en": "South Africa",
+        "de": "Südafrika",
+        "fa": "آفریقای جنوبی"
+      },
+      "capital": {
+        "en": "Pretoria",
+        "de": "Pretoria",
+        "fa": "پرتوریا"
+      },
+      "region": {
+        "en": "Africa",
+        "de": "Afrika",
+        "fa": "آفریقا"
+      },
+      "population": 63015904,
+      "area": 1221037,
+      "borders": 6,
+      "centroid": [
+        24.4,
+        -29.13
+      ]
+    }
+  ]
+}

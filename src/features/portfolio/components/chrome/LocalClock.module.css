@@ -1,0 +1,6 @@
+.clock {
+  display: inline-block;
+  min-inline-size: 4.2ch;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}

@@ -1,0 +1,166 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 100svh;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.1rem;
+  border-block-end: 1px solid var(--line);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-block-size: 44px;
+}
+
+.star {
+  inline-size: 22px;
+  block-size: 22px;
+  color: var(--spot);
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.top-code {
+  color: var(--muted);
+}
+
+.main {
+  flex: 1;
+  padding-block: clamp(2.5rem, 6vw, 5rem) clamp(2.5rem, 5vw, 4rem);
+}
+
+.eyebrow {
+  color: var(--spot);
+}
+
+.giant {
+  margin-block-start: 0.75rem;
+  font-family: var(--font-display);
+  font-size: clamp(6rem, 21vw, 17rem);
+  font-weight: 800;
+  font-stretch: 118%;
+  letter-spacing: -0.05em;
+  line-height: 0.8;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--line-strong);
+  user-select: none;
+}
+
+.copy {
+  margin-block-start: clamp(1.5rem, 3vw, 2.5rem);
+  display: grid;
+  gap: 0.75rem;
+  max-inline-size: 52ch;
+}
+
+.title {
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  font-weight: 700;
+  font-stretch: 110%;
+  letter-spacing: -0.015em;
+  line-height: 1.05;
+}
+
+.desc {
+  color: var(--muted);
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.locales {
+  margin-block-start: clamp(3rem, 6vw, 5rem);
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 2.25rem;
+}
+
+.locale {
+  border-block-start: 1px solid var(--line-strong);
+  padding-block-start: 1rem;
+}
+
+.locale-code {
+  color: var(--spot);
+}
+
+.locale-title {
+  margin-block-start: 0.7rem;
+  font-family: var(--font-body);
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.locale-desc {
+  margin-block-start: 0.55rem;
+  max-inline-size: 44ch;
+  color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.55;
+}
+
+.locale-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-block-start: 1rem;
+  padding-block-end: 0.2rem;
+  border-block-end: 1px solid var(--accent);
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.locale-link svg {
+  inline-size: 14px;
+  block-size: 14px;
+}
+
+@media (min-width: 900px) {
+  .locales {
+    grid-template-columns: 5fr 4fr 3fr;
+    column-gap: var(--gap);
+    row-gap: 0;
+  }
+
+  .locale:nth-child(2) {
+    margin-block-start: 1.75rem;
+  }
+
+  .locale:nth-child(3) {
+    margin-block-start: 3.5rem;
+  }
+}
+
+:lang(fa) .locale-title {
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.locale:lang(fa) {
+  font-family: 'Peyda Web', Tahoma, system-ui, sans-serif;
+  letter-spacing: 0;
+}
+
+:lang(fa) .locale-code,
+:lang(fa) .locale-link {
+  letter-spacing: 0;
+  text-transform: none;
+}

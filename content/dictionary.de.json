@@ -1,0 +1,239 @@
+{
+  "nav": {
+    "brand": "Ali Kouhfar",
+    "role": "Frontend-Entwickler",
+    "capabilities": "Kompetenzen",
+    "work": "Arbeiten",
+    "experience": "Erfahrung",
+    "lab": "Labor",
+    "approach": "Über mich",
+    "contact": "Kontakt",
+    "availability": "Verfügbar",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "skipToContent": "Zum Inhalt springen",
+    "primaryLabel": "Hauptnavigation",
+    "mobileLabel": "Mobile Navigation",
+    "portfolio": "Portfolio / 2026"
+  },
+  "hero": {
+    "eyebrow": "Die Architektur der Interaktion — Version 2026.01",
+    "statusShort": "Verfügbar",
+    "location": "Karaj, Iran",
+    "name": "Ali Kouhfar",
+    "role": "React · Next.js · TypeScript — produktionsreife Interfaces mit struktureller Präzision.",
+    "title1": "Frontend-",
+    "title2": "Entwickler",
+    "subtitle": "Ich baue produktionsreife Interfaces so, wie Gebäude entstehen — zuerst ",
+    "subtitleHighlight": "Lastpfade, Raster und Wegeführung",
+    "subtitleEnd": ", dann Pixel.",
+    "cta": "Ausgewählte Arbeiten ansehen",
+    "contactCta": "Kontakt aufnehmen",
+    "fig": "Abb. 01 — Porträt",
+    "coordinates": "35.8355° N / 50.9915° E",
+    "localTime": "Ortszeit",
+    "sheet": "Blatt 00 / Startseite",
+    "roleLabel": "Frontend-Entwickler",
+    "focusLabel": "Fokus",
+    "focusValue": "React, Next.js & TypeScript",
+    "experienceLabel": "Berufserfahrung",
+    "experienceValue": "2023 — heute",
+    "scrollHint": "Zu den Arbeiten",
+    "blueprint": "Digitaler Bauplan — 2026.01"
+  },
+  "capabilities": {
+    "eyebrow": "01 / Frontend-Kompetenzen",
+    "heading": "Frontend-Entwicklung & Interface-Systeme",
+    "desc": "Drei Bereiche der Frontend-Praxis: die React-Entwicklung, die das Interface ausliefert; die räumlichen Systeme, die ihm Koordinaten geben; und die Interface-Systeme, die es konsistent und barrierefrei halten.",
+    "note": "17 Kompetenzen in drei Disziplinen",
+    "labels": {
+      "disciplines": "Disziplinen",
+      "skills": "Kompetenzen"
+    },
+    "disciplines": [
+      {
+        "code": "D-01",
+        "title": "Frontend-Entwicklung",
+        "summary": "Komponentenarchitektur, Typsicherheit und Zustand — für den Produktivbetrieb gebaut, nicht für Demos.",
+        "items": [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "Zod & React Hook Form",
+          "Zustandsverwaltung",
+          "RTL & MSW"
+        ]
+      },
+      {
+        "code": "D-02",
+        "title": "Räumliches & geospatiales Web",
+        "summary": "Vektorkarten, Geometrie und Cluster — Schnittstellen, die in Koordinaten denken.",
+        "items": [
+          "MapLibre GL",
+          "Turf.js",
+          "Mapbox Draw",
+          "Geofencing",
+          "Punkt-Clustering"
+        ]
+      },
+      {
+        "code": "D-03",
+        "title": "Interface-Systeme & Barrierefreiheit",
+        "summary": "Design-Tokens, responsive Raster und barrierefreie Interaktion — die Regeln, die jeder Screen erbt.",
+        "items": [
+          "Design-Systeme",
+          "Responsives Layout",
+          "Rastersysteme",
+          "Barrierefreiheit",
+          "Motion & Interaktion"
+        ]
+      }
+    ]
+  },
+  "selectedWork": {
+    "eyebrow": "02 / Frontend-Arbeiten",
+    "heading": "Ausgewählte Frontend-Arbeiten",
+    "desc": "Jedes Projekt ist wie ein architektonisches Briefing aufgebaut: erst die Herausforderung, dann das Vorgehen, zuletzt das Ergebnis. Sechs Frontend-Projekte außerhalb von Anstellungen — unabhängige Kundenarbeit und eigene Produkte.",
+    "count": "06 Projekte",
+    "note": "Unabhängige Kunden- und Eigenprojekte. Arbeit für Unternehmen steht unter Erfahrung.",
+    "labels": {
+      "challenge": "Herausforderung",
+      "approach": "Vorgehen",
+      "outcome": "Ergebnis",
+      "technologies": "Technologien",
+      "project": "Projekt",
+      "visit": "Website öffnen",
+      "underNda": "Vertraulich (NDA)",
+      "clientProject": "Kundenprojekt",
+      "personalProject": "Eigenprojekt",
+      "live": "Live",
+      "published": "Veröffentlicht",
+      "nda": "NDA"
+    }
+  },
+  "experience": {
+    "eyebrow": "03 / Berufserfahrung",
+    "heading": "Beruflicher Werdegang",
+    "count": "03 Unternehmen",
+    "desc": "Die Unternehmen, in denen ich gearbeitet habe, als Verzeichnis gelesen: Zeitraum, Rolle und die dort gelieferte Frontend-Arbeit. Was für einen Arbeitgeber entstand, steht hier — nicht unter den ausgewählten Arbeiten.",
+    "note": "Arbeit für Unternehmen steht hier; unter den ausgewählten Arbeiten stehen nur Projekte außerhalb dieser Firmen.",
+    "labels": {
+      "plate": "Blatt",
+      "period": "Zeitraum",
+      "organisation": "Organisation",
+      "work": "Gelieferte Arbeit",
+      "current": "Aktuell",
+      "underNda": "Vertraulich",
+      "cancelled": "Abgebrochen"
+    }
+  },
+  "lab": {
+    "eyebrow": "04 / Frontend-Experimente",
+    "heading": "Das Labor",
+    "count": "02 Experimente",
+    "desc": "Was ich gerade im Frontend lerne, ausprobiere und neu aufbaue — keine fertigen Produkte, sondern laufende Experimente.",
+    "labels": {
+      "stack": "Technologien"
+    },
+    "items": [
+      {
+        "code": "R-01",
+        "title": "Three.js & WebGL",
+        "description": "Szenengraphen, eigene Shader und GPU‑freundliche Geometrie — Raum rendern statt im DOM zeichnen.",
+        "tags": [
+          "Three.js",
+          "React Three Fiber",
+          "GLSL"
+        ]
+      },
+      {
+        "code": "R-02",
+        "title": "Datenstrukturen & Algorithmen",
+        "description": "Graphen, Traversierung und Komplexitätsanalyse — die tragende Mathematik hinter Karten, Caches und Suche.",
+        "tags": [
+          "TypeScript",
+          "Graphen",
+          "Komplexität"
+        ]
+      }
+    ],
+    "note": "Forschungsnotizbuch — 2026"
+  },
+  "approach": {
+    "eyebrow": "05 / Über mich & Arbeitsweise",
+    "heading": "Frontend-Entwicklung, geprägt von Architektur.",
+    "lead": "Ich bin Frontend-Entwickler mit einem Hintergrund in Architekturingenieurwesen. Ich baue React-Systeme so, wie ich Strukturen zu lesen lernte: Spannweite reduzieren, den Lastpfad sichtbar halten, Ausgänge offensichtlich machen. Das Ergebnis sind Interfaces, die schnell, barrierefrei und strukturell belastbar sind.",
+    "facts": [
+      {
+        "label": "Rolle",
+        "value": "Frontend-Entwickler"
+      },
+      {
+        "label": "Berufserfahrung",
+        "value": "Frontend-Entwicklung seit 2023"
+      },
+      {
+        "label": "Ausbildung",
+        "value": "B.Arch. — Architektur"
+      },
+      {
+        "label": "Standort",
+        "value": "Karaj, Iran — 35.8355° N"
+      },
+      {
+        "label": "Ansatz",
+        "value": "Räumliche Systeme, von Anfang an barrierefrei"
+      }
+    ],
+    "principles": [
+      {
+        "code": "01",
+        "structural": "Lastverteilung",
+        "applied": "Zustandsverantwortung",
+        "description": "Zustand ist strukturelle Last. Ich platziere ihn dort, wo er den Renderpfad am wenigsten belastet, und halte pro Spannweite eine Quelle der Wahrheit."
+      },
+      {
+        "code": "02",
+        "structural": "Rastersysteme",
+        "applied": "Komponentengeometrie",
+        "description": "Ein Raster ist eine Übereinkunft, keine Dekoration. Tokens, Abstände und Primitiven bilden eine Geometrie, die jeder Screen erbt."
+      },
+      {
+        "code": "03",
+        "structural": "Wegeführung",
+        "applied": "Barrierefreie Abläufe",
+        "description": "Menschen kommen an, bewegen sich und gehen. Fokusreihenfolge, Orientierungspunkte und Bewegungspräferenzen sind die Korridore einer Oberfläche."
+      }
+    ],
+    "signature": "Struktur vor Oberfläche.",
+    "signatureNote": "Ali Kouhfar — Karaj, 2026",
+    "sectionNote": "Abschnitt 05 — Lastpfade / Raster / Wegeführung"
+  },
+  "contact": {
+    "eyebrow": "06 / Kontakt",
+    "heading": "Bauen wir etwas, das trägt.",
+    "whoami": "whoami",
+    "whoamiValue": "Frontend-Entwickler · React · Next.js · TypeScript",
+    "promptContact": "contact --priority=high",
+    "promptConnect": "connect",
+    "status": "Verfügbar für ausgewählte Projekte",
+    "location": "Karaj, Iran (GMT+3:30)",
+    "navLabel": "Bereiche",
+    "copyEmail": "E-Mail-Adresse kopieren",
+    "copied": "Kopiert",
+    "backToTop": "Nach oben",
+    "colophon": "Gesetzt in Inter, JetBrains Mono & Peyda · Von Grund auf gestaltet, keine Vorlagen.",
+    "rights": "Alle Rechte vorbehalten.",
+    "emailHint": "Am schnellsten erreichen Sie mich per E-Mail.",
+    "statusLabel": "Verfügbarkeit",
+    "locationLabel": "Standort",
+    "languagesLabel": "Sprachen",
+    "languages": "Persisch (Muttersprache) · Englisch (fließend) · Deutsch (berufliche Kenntnisse)"
+  },
+  "meta": {
+    "title": "Frontend-Entwickler",
+    "description": "Ali Kouhfar ist Frontend-Entwickler und baut produktionsreife Interfaces mit React, Next.js und TypeScript. Sein Hintergrund als Architekturingenieur prägt seinen Zugang zu Struktur, Barrierefreiheit und räumlichen Systemen.",
+    "tagline": "Die Architektur der Interaktion"
+  }
+}

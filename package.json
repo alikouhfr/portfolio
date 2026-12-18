@@ -1,41 +1,34 @@
 {
   "name": "portfolio",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint src --max-warnings=0"
+    "lint": "eslint src --max-warnings=0",
+    "content:diff": "bun run scripts/contentDiff.ts",
+    "geo:build": "python3 scripts/buildGeo.py --geo ../geosphere/public/data/countries.geo.json --baked ../geosphere/src/assets/data/countries.baked.json --root .",
+    "make:assets": "node scripts/makeAssets.mjs",
+    "portrait:build": "python3 scripts/makePortrait.py && node scripts/makeAssets.mjs"
   },
   "dependencies": {
-    "@tabler/icons-react": "^3.41.1",
-    "class-variance-authority": "^0.7.1",
-    "clsx": "^2.1.1",
-    "lucide-react": "^0.525.0",
-    "motion": "^12.23.12",
     "next": "^16.1.6",
-    "next-themes": "^0.4.6",
-    "radix-ui": "^1.4.3",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "tailwind-merge": "^3.3.1"
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
-    "@iconify/react": "^6.0.2",
-    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/three": "^0.187.0",
     "eslint": "^9",
     "eslint-config-next": "15.4.3",
     "prettier": "^3.6.2",
-    "prettier-plugin-tailwindcss": "^0.6.14",
     "puppeteer-core": "^25.16.0",
     "sharp": "^0.34.5",
-    "tailwindcss": "^4",
-    "tw-animate-css": "^1.3.5",
     "typescript": "^5"
   }
 }

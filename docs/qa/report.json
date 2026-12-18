@@ -1,0 +1,495 @@
+{
+  "checkedAt": "2026-12-18T13:57:39.587Z",
+  "origin": "http://localhost:3100",
+  "sections": {
+    "responsive": {
+      "en": {
+        "320": {
+          "scrollW": 320,
+          "clientW": 320,
+          "h1": "Ali Kouhfar — Frontend Developer. Frontend Developer",
+          "lang": "en",
+          "dir": "ltr",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "Frontend Developer — Ali Kouhfar"
+        },
+        "390": {
+          "scrollW": 390,
+          "clientW": 390,
+          "h1": "Ali Kouhfar — Frontend Developer. Frontend Developer",
+          "lang": "en",
+          "dir": "ltr",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "Frontend Developer — Ali Kouhfar"
+        },
+        "768": {
+          "scrollW": 768,
+          "clientW": 768,
+          "h1": "Ali Kouhfar — Frontend Developer. Frontend Developer",
+          "lang": "en",
+          "dir": "ltr",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "Frontend Developer — Ali Kouhfar"
+        },
+        "1024": {
+          "scrollW": 1024,
+          "clientW": 1024,
+          "h1": "Ali Kouhfar — Frontend Developer. Frontend Developer",
+          "lang": "en",
+          "dir": "ltr",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "Frontend Developer — Ali Kouhfar"
+        },
+        "1440": {
+          "scrollW": 1440,
+          "clientW": 1440,
+          "h1": "Ali Kouhfar — Frontend Developer. Frontend Developer",
+          "lang": "en",
+          "dir": "ltr",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "Frontend Developer — Ali Kouhfar"
+        },
+        "1920": {
+          "scrollW": 1920,
+          "clientW": 1920,
+          "h1": "Ali Kouhfar — Frontend Developer. Frontend Developer",
+          "lang": "en",
+          "dir": "ltr",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "Frontend Developer — Ali Kouhfar"
+        },
+        "meta": {
+          "description": "Ali Kouhfar is a frontend developer building production interfaces with React, Next.js, and TypeScript. An architectural engineering background informs his approach to structure, accessibility, and spatial systems.",
+          "ogTitle": "Frontend Developer — Ali Kouhfar",
+          "ogImage": "https://alikouhfar.runflare.run/og/en.png",
+          "canonical": [
+            "https://alikouhfar.runflare.run/en"
+          ],
+          "alternates": [
+            "en:https://alikouhfar.runflare.run/en",
+            "de:https://alikouhfar.runflare.run/de",
+            "fa:https://alikouhfar.runflare.run/fa",
+            "x-default:https://alikouhfar.runflare.run/en"
+          ],
+          "jsonLd": true
+        }
+      },
+      "de": {
+        "320": {
+          "scrollW": 320,
+          "clientW": 320,
+          "h1": "Ali Kouhfar — Frontend-Entwickler. Frontend- Entwickler",
+          "lang": "de",
+          "dir": "ltr",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "Frontend-Entwickler — Ali Kouhfar"
+        },
+        "390": {
+          "scrollW": 390,
+          "clientW": 390,
+          "h1": "Ali Kouhfar — Frontend-Entwickler. Frontend- Entwickler",
+          "lang": "de",
+          "dir": "ltr",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "Frontend-Entwickler — Ali Kouhfar"
+        },
+        "768": {
+          "scrollW": 768,
+          "clientW": 768,
+          "h1": "Ali Kouhfar — Frontend-Entwickler. Frontend- Entwickler",
+          "lang": "de",
+          "dir": "ltr",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "Frontend-Entwickler — Ali Kouhfar"
+        },
+        "1024": {
+          "scrollW": 1024,
+          "clientW": 1024,
+          "h1": "Ali Kouhfar — Frontend-Entwickler. Frontend- Entwickler",
+          "lang": "de",
+          "dir": "ltr",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "Frontend-Entwickler — Ali Kouhfar"
+        },
+        "1440": {
+          "scrollW": 1440,
+          "clientW": 1440,
+          "h1": "Ali Kouhfar — Frontend-Entwickler. Frontend- Entwickler",
+          "lang": "de",
+          "dir": "ltr",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "Frontend-Entwickler — Ali Kouhfar"
+        },
+        "1920": {
+          "scrollW": 1920,
+          "clientW": 1920,
+          "h1": "Ali Kouhfar — Frontend-Entwickler. Frontend- Entwickler",
+          "lang": "de",
+          "dir": "ltr",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "Frontend-Entwickler — Ali Kouhfar"
+        },
+        "meta": {
+          "description": "Ali Kouhfar ist Frontend-Entwickler und baut produktionsreife Interfaces mit React, Next.js und TypeScript. Sein Hintergrund als Architekturingenieur prägt seinen Zugang zu Struktur, Barrierefreiheit und räumlichen Systemen.",
+          "ogTitle": "Frontend-Entwickler — Ali Kouhfar",
+          "ogImage": "https://alikouhfar.runflare.run/og/de.png",
+          "canonical": [
+            "https://alikouhfar.runflare.run/de"
+          ],
+          "alternates": [
+            "en:https://alikouhfar.runflare.run/en",
+            "de:https://alikouhfar.runflare.run/de",
+            "fa:https://alikouhfar.runflare.run/fa",
+            "x-default:https://alikouhfar.runflare.run/en"
+          ],
+          "jsonLd": true
+        }
+      },
+      "fa": {
+        "320": {
+          "scrollW": 320,
+          "clientW": 320,
+          "h1": "علی کوه‌فر — توسعه‌دهنده فرانت‌اند. توسعه‌دهنده فرانت‌اند",
+          "lang": "fa",
+          "dir": "rtl",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "توسعه‌دهنده فرانت‌اند — علی کوه‌فر"
+        },
+        "390": {
+          "scrollW": 390,
+          "clientW": 390,
+          "h1": "علی کوه‌فر — توسعه‌دهنده فرانت‌اند. توسعه‌دهنده فرانت‌اند",
+          "lang": "fa",
+          "dir": "rtl",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "توسعه‌دهنده فرانت‌اند — علی کوه‌فر"
+        },
+        "768": {
+          "scrollW": 768,
+          "clientW": 768,
+          "h1": "علی کوه‌فر — توسعه‌دهنده فرانت‌اند. توسعه‌دهنده فرانت‌اند",
+          "lang": "fa",
+          "dir": "rtl",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "توسعه‌دهنده فرانت‌اند — علی کوه‌فر"
+        },
+        "1024": {
+          "scrollW": 1024,
+          "clientW": 1024,
+          "h1": "علی کوه‌فر — توسعه‌دهنده فرانت‌اند. توسعه‌دهنده فرانت‌اند",
+          "lang": "fa",
+          "dir": "rtl",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "توسعه‌دهنده فرانت‌اند — علی کوه‌فر"
+        },
+        "1440": {
+          "scrollW": 1440,
+          "clientW": 1440,
+          "h1": "علی کوه‌فر — توسعه‌دهنده فرانت‌اند. توسعه‌دهنده فرانت‌اند",
+          "lang": "fa",
+          "dir": "rtl",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "توسعه‌دهنده فرانت‌اند — علی کوه‌فر"
+        },
+        "1920": {
+          "scrollW": 1920,
+          "clientW": 1920,
+          "h1": "علی کوه‌فر — توسعه‌دهنده فرانت‌اند. توسعه‌دهنده فرانت‌اند",
+          "lang": "fa",
+          "dir": "rtl",
+          "h2": 6,
+          "h3": 14,
+          "bleed": [],
+          "title": "توسعه‌دهنده فرانت‌اند — علی کوه‌فر"
+        },
+        "meta": {
+          "description": "علی کوه‌فر توسعه‌دهنده فرانت‌اند است و رابط‌های تولیدی را با React، Next.js و TypeScript می‌سازد. پیشینه مهندسی معماری او به ساختار، دسترس‌پذیری و سیستم‌های مکانی جهت می‌دهد.",
+          "ogTitle": "توسعه‌دهنده فرانت‌اند — علی کوه‌فر",
+          "ogImage": "https://alikouhfar.runflare.run/og/fa.png",
+          "canonical": [
+            "https://alikouhfar.runflare.run/fa"
+          ],
+          "alternates": [
+            "en:https://alikouhfar.runflare.run/en",
+            "de:https://alikouhfar.runflare.run/de",
+            "fa:https://alikouhfar.runflare.run/fa",
+            "x-default:https://alikouhfar.runflare.run/en"
+          ],
+          "jsonLd": true
+        }
+      }
+    },
+    "a11y": {
+      "contrastFailures": [],
+      "contrastChecked": 475,
+      "images": [
+        {
+          "src": "",
+          "alt": "Orthographic globe with country boundaries",
+          "w": 0
+        },
+        {
+          "src": "",
+          "alt": "Flat world map with country boundaries",
+          "w": 0
+        },
+        {
+          "src": "",
+          "alt": "Ali Kouhfar in a studio portrait against a warm plaster backdrop.",
+          "w": 0
+        }
+      ],
+      "imagesWithoutAlt": 0,
+      "linksWithoutName": 0,
+      "buttonsWithoutName": 0,
+      "buttonCount": 10,
+      "landmarkCount": 22,
+      "headingOrder": [
+        "H1:Ali Kouhfar — Frontend Dev",
+        "H2:Frontend engineering & int",
+        "H3:Frontend Engineering",
+        "H3:Spatial & Geospatial Web",
+        "H3:Interface Systems & Access",
+        "H2:Selected Frontend Work",
+        "H3:Shiralinia Books — The Aut",
+        "H3:MARTEX — Iranian Women Pai",
+        "H3:Portfolio — Studio Gallery",
+        "H3:Chronicle — Film & TV Jour",
+        "H3:GeoSphere — Geographical E",
+        "H4:One country, two views",
+        "H3:Wayfare — Travel Wishlist ",
+        "H2:Employment Record",
+        "H3:Isiran",
+        "H4:Keramat — Retirement Servi",
+        "H4:Padin — B2B Administration",
+        "H3:Setigh Fara Ofogh",
+        "H4:Sepahtan — Live Fleet Oper",
+        "H3:Isiran Institute",
+        "H4:TBAO — Storefront & Recrui",
+        "H4:Isilearning — Learning Pla",
+        "H2:The Lab",
+        "H3:Three.js & WebGL",
+        "H3:Data structures & algorith",
+        "H2:Frontend engineering, shap",
+        "H2:Let’s build something that"
+      ],
+      "skipFirst": false,
+      "skipTargetExists": true
+    },
+    "keyboard": {
+      "firstTabsMobile": [
+        "A:Skip to content",
+        "A:Ali Kouhfar",
+        "BUTTON:Index — Open menu",
+        "A:VIEW SELECTED WORK",
+        "A:LET’S TALK",
+        "A:SCROLL TO WORK",
+        "A:VISIT SITE",
+        "A:VISIT SITE"
+      ],
+      "dialog": {
+        "open": true,
+        "focusInside": true,
+        "focusLabel": "Close menu",
+        "htmlLocked": "hidden",
+        "links": 10
+      },
+      "dialogAfterEsc": {
+        "open": false,
+        "focusBackOnButton": true,
+        "htmlOverflow": "visible"
+      },
+      "dialogNav": {
+        "dialogOpen": false,
+        "hash": "#lab",
+        "labTop": 68
+      }
+    },
+    "globe": {
+      "beforeScroll": "idle",
+      "afterScroll": {
+        "status": "ready",
+        "canvasOpacity": "1",
+        "canvasSize": [
+          595,
+          440
+        ],
+        "facts": "CAPITAL Tehran REGION Asia POPULATION 87,134,000 AREA 1,648,195 km² NEIGHBOURS 7",
+        "gl": true
+      },
+      "afterSelect": {
+        "pressed": [
+          "GLOBE",
+          "Germany Berlin"
+        ],
+        "facts": "CAPITAL Berlin REGION Europe POPULATION 83,298,787 AREA 357,114 km² NEIGHBOURS 9"
+      },
+      "flatMode": {
+        "mode": "flat",
+        "flatVisible": "visible",
+        "highlightedShapes": 1,
+        "activeShapes": 0
+      },
+      "backToGlobe": "globe",
+      "canvasFocused": "CANVAS",
+      "requests": [
+        "/geo/globe-still.svg 200",
+        "/models/globe.glb 200"
+      ],
+      "reducedMotion": {
+        "animations": 0,
+        "girihDash": "0px",
+        "globeStatus": "ready"
+      },
+      "noWebgl": {
+        "status": "flat",
+        "mode": "flat",
+        "fallbackNote": true,
+        "toggles": 0,
+        "canvasInert": "none"
+      }
+    },
+    "tile": {
+      "beforeScroll": "idle",
+      "afterScroll": {
+        "status": "ready",
+        "canvasOpacity": "1",
+        "canvasSize": [
+          680,
+          288
+        ],
+        "label": "A three-dimensional girih rosette rendered live in WebGL",
+        "gl": true
+      },
+      "canvasFocused": "CANVAS",
+      "noWebgl": {
+        "status": "flat",
+        "fallbackNote": true,
+        "canvasInert": "none"
+      }
+    },
+    "fonts": {
+      "en": {
+        "body": "\"Instrument Sans Web\"",
+        "display": "\"Archivo Web\"",
+        "accent": "\"Instrument Serif Web\"",
+        "loaded": [
+          "Archivo Web:100 900",
+          "Instrument Sans Web:400 700",
+          "Instrument Serif Web:400"
+        ]
+      },
+      "de": {
+        "body": "\"Instrument Sans Web\"",
+        "display": "\"Archivo Web\"",
+        "accent": "\"Instrument Serif Web\"",
+        "loaded": [
+          "Archivo Web:100 900",
+          "Instrument Sans Web:400 700",
+          "Instrument Serif Web:400"
+        ]
+      },
+      "fa": {
+        "body": "\"Peyda Web\"",
+        "display": "\"Peyda Web\"",
+        "accent": "\"Peyda Web\"",
+        "loaded": [
+          "Peyda Web:400",
+          "Peyda Web:600",
+          "Peyda Web:700",
+          "Peyda Web:800"
+        ]
+      }
+    },
+    "parity": {
+      "en": {
+        "checked": 219,
+        "missing": [],
+        "missingCount": 0
+      },
+      "de": {
+        "checked": 220,
+        "missing": [],
+        "missingCount": 0
+      },
+      "fa": {
+        "checked": 220,
+        "missing": [],
+        "missingCount": 0
+      }
+    },
+    "routes": {
+      "homeRedirect": {
+        "status": 200,
+        "url": "/en"
+      },
+      "en": {
+        "status": 200,
+        "url": "/en"
+      },
+      "de": {
+        "status": 200,
+        "url": "/de"
+      },
+      "fa": {
+        "status": 200,
+        "url": "/fa"
+      },
+      "notFound": {
+        "status": 404,
+        "url": "/en/does-not-exist"
+      },
+      "notFoundTitle": "404 — Page not found · Ali Kouhfar",
+      "assets": {
+        "/sitemap.xml": 200,
+        "/robots.txt": 200,
+        "/manifest.webmanifest": 200,
+        "/og/en.png": 200,
+        "/og/de.png": 200,
+        "/og/fa.png": 200,
+        "/models/globe.glb": 200,
+        "/geo/globe-still.svg": 200,
+        "/geo/world-2d.svg": 200,
+        "/icons/icon-512.png": 200,
+        "/icon.svg": 200,
+        "/apple-icon.png": 200,
+        "/images/portrait/portrait-880.avif": 200
+      },
+      "sitemapSample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\"> <url> <loc>https://alikouhfar.runflare.run/en</loc> <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://alikouhfar.runflare.run/en\" /> <xhtml:link rel=\"alternate\" hreflang=\""
+    }
+  }
+}

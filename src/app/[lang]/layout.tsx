@@ -1,11 +1,11 @@
 import type { Metadata, Viewport } from 'next'
-import type { ReactNode } from 'react'
-import { LOCALES, OG_LOCALES, SITE_KEYWORDS, SITE_NAME, SITE_URL } from '@/config/site'
-import type { Locale } from '@/types/content'
-import type { PageProps } from '@/types/props'
+import type { ReactElement } from 'react'
+import type { Locale, LocaleLayoutProps } from '@/features/portfolio'
+import { LOCALES, OG_LOCALES, SITE_KEYWORDS, SITE_NAME, SITE_URL, isLocale } from '@/shared/config/site'
 import '../globals.css'
 
-export const generateStaticParams = () => LOCALES.map((lang) => ({ lang }))
+export const generateStaticParams = (): Array<{ lang: Locale }> =>
+  LOCALES.map((lang) => ({ lang }))
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -28,14 +28,9 @@ export const viewport: Viewport = {
   colorScheme: 'dark',
 }
 
-export type LocaleLayoutProps = {
-  children: ReactNode
-  params: PageProps['params']
-}
-
-const LocaleLayout = async ({ children, params }: LocaleLayoutProps) => {
+const LocaleLayout = async ({ children, params }: LocaleLayoutProps): Promise<ReactElement> => {
   const { lang } = await params
-  const locale: Locale = LOCALES.includes(lang as Locale) ? (lang as Locale) : 'en'
+  const locale: Locale = isLocale(lang) ? lang : 'en'
   const persian = locale === 'fa'
 
   return (

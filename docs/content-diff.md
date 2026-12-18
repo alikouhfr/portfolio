@@ -23,7 +23,7 @@ and are listed here for transparency.
 - `hero.fig` — old drawing-sheet chrome
 - `hero.sheet` — old drawing-sheet chrome
 - `hero.blueprint` — old drawing-sheet chrome
-- `contact.colophon` — names the retired type system (Inter, JetBrains Mono, Peyda)
+- `contact.colophon` — names the retired layout chrome (Inter, JetBrains Mono; Peyda returned for fa in the 2026 review)
 - `experience.labels.plate` — the old schedule-table column header
 - `experience.labels.period` — the old schedule-table column header; the new record shows the period without slapping a label on it
 

@@ -60,7 +60,7 @@ Each record: `id`, `link?`, `cover`, `scope`, `visibility`, `stack[]` and `copy`
 
 - [x] All links kept exactly; no URL invented for the four personal products.
 - [x] `cover` kept as a legacy data key only — no legacy cover SVG is reused or shipped.
-- [x] GeoSphere's id is the hook for the 3D study (`GLOBE_PROJECT_ID` in `src/config/site.ts`).
+- [x] GeoSphere's id is the hook for the 3D study (`GLOBE_PROJECT_ID` in `src/shared/config/site.ts`).
 
 ## 3. Experience — `content/experience.json` (3 employers, 5 employer projects)
 
@@ -80,10 +80,10 @@ Each record: `id`, `link?`, `cover`, `scope`, `visibility`, `stack[]` and `copy`
 
 - `content/not-found.json` — 3 locales × 4 strings (`eyebrow`, `heading`, `description`, `home`).
   Rendered on the static 404 and on the unknown-locale fallback.
-- `content/ui.json` — **new** (never replacing legacy copy): 22 strings × 3 locales for the index
-  drawer, language/close labels, portrait alt text, and the GeoSphere study (kicker, title,
-  body, countries, drag hint, view toggle, five fact labels, source, fallback, two alt texts,
-  selected label).
+- `content/ui.json` — **new** (never replacing legacy copy): 25 strings × 3 locales for the index
+  drawer, language/close labels, portrait alt text, the GeoSphere study (kicker, title, body,
+  countries, drag hint, view toggle, five fact labels, source, fallback, two alt texts, selected
+  label) and the Lab girih relief (label, hint, fallback).
 
 ## 5. Site metadata — `content/site.json`
 
@@ -98,12 +98,14 @@ Each record: `id`, `link?`, `cover`, `scope`, `visibility`, `stack[]` and `copy`
 | Asset | Status |
 | --- | --- |
 | `public/images/portrait.png` | kept untouched (3024×4032 source) |
-| `public/images/portrait/portrait-{560,880}.{avif,webp,jpg}` | new 4:5 crops derived from the source (sharp, bottom-trimmed) |
+| `scripts/assets/portrait-mask.png` | **new** — macOS Vision person mask (1512×2016) of `portrait.png` |
+| `scripts/assets/portrait-studio.jpg` | **new** — 2400×3000 studio master (`scripts/make-portrait.py`: cutout on plaster seamless, warm key, chin shadow, 4:5 crop) |
+| `public/images/portrait/portrait-{560,880}.{avif,webp,jpg}` | **new** crops from the studio master (sharp; 4:5) |
 | `public/og/{en,de,fa}.png` | **new** 1200×630 cards generated from the new design (`scripts/make-og.ts`) |
 | `public/icons/*`, `src/app/icon.svg`, `src/app/apple-icon.png` | **new** eight-point star mark (`scripts/make-assets.mjs`) |
 | `public/models/globe.glb` | **new** ~194 KB — built from GeoSphere's country dataset (`scripts/build-geo.py`) |
 | `public/geo/globe-still.svg`, `public/geo/world-2d.svg` | **new** static globe + 2D map from the same data |
-| legacy project-cover SVGs, old OG cards, old icon set | removed with the retired design (recoverable from `main`) |
+| legacy project-cover SVGs, old OG cards, old fonts, portrait beach crop | removed with the retired design (recoverable from `main`) |
 
 ## 7. GeoSphere study data — `content/geo/`
 

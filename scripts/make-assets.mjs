@@ -3,22 +3,18 @@ import { mkdir } from 'node:fs/promises'
 import path from 'node:path'
 
 const root = process.cwd()
-const source = path.join(root, 'public/images/portrait.png')
+// Studio master produced by scripts/make-portrait.py from the untouched
+// public/images/portrait.png + scripts/assets/portrait-mask.png.
+const source = path.join(root, 'scripts/assets/portrait-studio.jpg')
 const outDir = path.join(root, 'public/images/portrait')
 const iconDir = path.join(root, 'public/icons')
 
 await mkdir(outDir, { recursive: true })
 await mkdir(iconDir, { recursive: true })
 
-const { width, height } = await sharp(source).metadata()
-const cropHeight = Math.min(height, Math.round((width * 5) / 4))
-const cropped = await sharp(source)
-  .extract({ left: 0, top: height - cropHeight, width, height: cropHeight })
-  .toBuffer()
-
 for (const width of [560, 880]) {
   const height = Math.round((width * 5) / 4)
-  const base = sharp(cropped).resize(width, height, { fit: 'cover' })
+  const base = sharp(source).resize(width, height, { fit: 'cover' })
   await base.clone().avif({ quality: 52 }).toFile(path.join(outDir, `portrait-${width}.avif`))
   await base.clone().webp({ quality: 78 }).toFile(path.join(outDir, `portrait-${width}.webp`))
   await base.clone().jpeg({ quality: 82, mozjpeg: true }).toFile(path.join(outDir, `portrait-${width}.jpg`))
@@ -43,4 +39,4 @@ for (const icon of icons) {
   await sharp(Buffer.from(icon.svg)).resize(icon.size, icon.size).png().toFile(icon.out)
 }
 
-console.log('assets written', { cropHeight, icons: icons.length })
+console.log('assets written', { portrait: 'studio master', icons: icons.length })

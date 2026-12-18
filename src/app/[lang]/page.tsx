@@ -1,5 +1,23 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
+import type { ReactElement } from 'react'
+import {
+  Approach,
+  Capabilities,
+  Contact,
+  ExperienceSection,
+  Hero,
+  Lab,
+  SiteChrome,
+  SiteFooter,
+  Work,
+  buildSectionLinks,
+  getDictionary,
+  getExperience,
+  getProjects,
+  getUi,
+} from '@/features/portfolio'
+import type { Locale, PageProps } from '@/features/portfolio'
 import {
   CONTACT_EMAIL,
   GITHUB_URL,
@@ -13,26 +31,9 @@ import {
   STRUCTURED_EMAIL,
   TIME_ZONE,
   isLocale,
-} from '@/config/site'
-import { SiteChrome } from '@/components/chrome/SiteChrome'
-import { SiteFooter } from '@/components/chrome/SiteFooter'
-import { Approach } from '@/components/sections/Approach'
-import { Capabilities } from '@/components/sections/Capabilities'
-import { Contact } from '@/components/sections/Contact'
-import { ExperienceSection } from '@/components/sections/Experience'
-import { Hero } from '@/components/sections/Hero'
-import { Lab } from '@/components/sections/Lab'
-import { Work } from '@/components/sections/Work'
-import { getDictionary, getExperience, getProjects, getUi } from '@/lib/content'
-import { buildSectionLinks } from '@/lib/nav'
-import type { Locale } from '@/types/content'
-import type { PageProps } from '@/types/props'
+} from '@/shared/config/site'
 
-type RouteParams = {
-  params: Promise<{ lang: string }>
-}
-
-export const generateMetadata = async ({ params }: RouteParams): Promise<Metadata> => {
+export const generateMetadata = async ({ params }: PageProps): Promise<Metadata> => {
   const { lang } = await params
   if (!isLocale(lang)) return {}
 
@@ -76,7 +77,7 @@ export const generateMetadata = async ({ params }: RouteParams): Promise<Metadat
   }
 }
 
-const HomePage = async ({ params }: PageProps) => {
+const HomePage = async ({ params }: PageProps): Promise<ReactElement> => {
   const { lang } = await params
   if (!isLocale(lang)) notFound()
 
@@ -125,7 +126,7 @@ const HomePage = async ({ params }: PageProps) => {
         <Capabilities dict={dict} />
         <Work dict={dict} locale={locale} projects={projects} />
         <ExperienceSection dict={dict} locale={locale} companies={companies} />
-        <Lab dict={dict} />
+        <Lab dict={dict} locale={locale} />
         <Approach dict={dict} portraitAlt={ui.portraitAlt} />
         <Contact
           dict={dict}

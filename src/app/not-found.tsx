@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { LOCALES } from '@/config/site'
-import { getNotFound } from '@/lib/content'
-import { Arrow } from '@/components/primitives/Arrow'
-import { Star } from '@/components/primitives/Star'
+import { LOCALES } from '@/shared/config/site'
+import { getNotFound } from '@/features/portfolio'
+import { Arrow } from '@/shared'
+import { Star } from '@/shared'
 import styles from './not-found.module.css'
 import './globals.css'
 
@@ -11,18 +11,19 @@ export const metadata: Metadata = {
   title: '404 — Page not found · Ali Kouhfar',
 }
 
-const english = getNotFound('en')
+const NotFound = () => {
+  const english = getNotFound('en')
 
-const NotFound = () => (
+  return (
   <html lang="en" dir="ltr">
     <body>
       <div data-tone="night" className={styles.page}>
         <header className={`wrap ${styles.top}`}>
           <Link className={styles.brand} href="/en">
             <Star className={styles.star} />
-            <span className={styles.brandName}>Ali Kouhfar</span>
+            <span className={styles['brand-name']}>Ali Kouhfar</span>
           </Link>
-          <p className={`label ${styles.topCode}`}>404</p>
+          <p className={`label ${styles['top-code']}`}>404</p>
         </header>
 
         <main className={`wrap ${styles.main}`}>
@@ -45,14 +46,14 @@ const NotFound = () => (
                   dir={locale === 'fa' ? 'rtl' : 'ltr'}
                   className={styles.locale}
                 >
-                  <p className={`label ${styles.localeCode}`}>
+                  <p className={`label ${styles['locale-code']}`}>
                     {locale.toUpperCase()} — {copy.eyebrow}
                   </p>
-                  <h2 className={styles.localeTitle}>{copy.heading}</h2>
-                  <p className={styles.localeDesc}>{copy.description}</p>
-                  <Link className={styles.localeLink} href={`/${locale}`}>
+                  <h2 className={styles['locale-title']}>{copy.heading}</h2>
+                  <p className={styles['locale-desc']}>{copy.description}</p>
+                  <Link className={styles['locale-link']} href={`/${locale}`}>
                     {copy.home}
-                    <Arrow className="flipRtl" />
+                    <Arrow className="flip-rtl" />
                   </Link>
                 </li>
               )
@@ -62,6 +63,7 @@ const NotFound = () => (
       </div>
     </body>
   </html>
-)
+  )
+}
 
 export default NotFound

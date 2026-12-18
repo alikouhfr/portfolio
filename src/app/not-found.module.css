@@ -26,7 +26,7 @@
   color: var(--spot);
 }
 
-.brandName {
+.brand-name {
   font-family: var(--font-display);
   font-size: 0.76rem;
   font-weight: 600;
@@ -34,7 +34,7 @@
   text-transform: uppercase;
 }
 
-.topCode {
+.top-code {
   color: var(--muted);
 }
 
@@ -93,11 +93,11 @@
   padding-block-start: 1rem;
 }
 
-.localeCode {
+.locale-code {
   color: var(--spot);
 }
 
-.localeTitle {
+.locale-title {
   margin-block-start: 0.7rem;
   font-family: var(--font-body);
   font-size: 1.3rem;
@@ -105,7 +105,7 @@
   line-height: 1.2;
 }
 
-.localeDesc {
+.locale-desc {
   margin-block-start: 0.55rem;
   max-inline-size: 44ch;
   color: var(--muted);
@@ -113,7 +113,7 @@
   line-height: 1.55;
 }
 
-.localeLink {
+.locale-link {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
@@ -128,7 +128,7 @@
   color: var(--accent);
 }
 
-.localeLink svg {
+.locale-link svg {
   inline-size: 14px;
   block-size: 14px;
 }
@@ -149,18 +149,18 @@
   }
 }
 
-:lang(fa) .localeTitle {
+:lang(fa) .locale-title {
   font-weight: 600;
   line-height: 1.6;
 }
 
 .locale:lang(fa) {
-  font-family: 'Vazirmatn Web', Tahoma, system-ui, sans-serif;
+  font-family: 'Peyda Web', Tahoma, system-ui, sans-serif;
   letter-spacing: 0;
 }
 
-:lang(fa) .localeCode,
-:lang(fa) .localeLink {
+:lang(fa) .locale-code,
+:lang(fa) .locale-link {
   letter-spacing: 0;
   text-transform: none;
 }

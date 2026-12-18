@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next'
-import { SITE_URL } from '@/config/site'
+import { SITE_URL } from '@/shared/config/site'
 
 const robots = (): MetadataRoute.Robots => ({
   rules: {

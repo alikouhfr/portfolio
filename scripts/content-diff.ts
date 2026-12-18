@@ -95,7 +95,7 @@ ${missing.length === 0 ? '**Result: every legacy string is present verbatim in `
 These six labels described the retired layout, not the work; they stay in \`content/dictionary.*.json\` verbatim
 and are listed here for transparency.
 
-${unrendered.map((key) => `- \`${key}\` — ${key === 'contact.colophon' ? 'names the retired type system (Inter, JetBrains Mono, Peyda)' : key === 'experience.labels.plate' ? 'the old schedule-table column header' : key === 'experience.labels.period' ? 'the old schedule-table column header; the new record shows the period without slapping a label on it' : 'old drawing-sheet chrome'}`).join('\n')}
+${unrendered.map((key) => `- \`${key}\` — ${key === 'contact.colophon' ? 'names the retired layout chrome (Inter, JetBrains Mono; Peyda returned for fa in the 2026 review)' : key === 'experience.labels.plate' ? 'the old schedule-table column header' : key === 'experience.labels.period' ? 'the old schedule-table column header; the new record shows the period without slapping a label on it' : 'old drawing-sheet chrome'}`).join('\n')}
 
 ## Conditional labels (wired, no data triggers them)
 

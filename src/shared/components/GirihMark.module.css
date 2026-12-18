@@ -1,0 +1,25 @@
+.mark {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  color: currentColor;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.shape {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.15;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.guide {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 0.85;
+  stroke-dasharray: 2.6 4.4;
+  vector-effect: non-scaling-stroke;
+  opacity: 0.7;
+}

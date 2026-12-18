@@ -3,7 +3,12 @@
     "index": "Index",
     "language": "Language",
     "close": "Close",
-    "portraitAlt": "Ali Kouhfar standing at the shoreline under an overcast sky.",
+    "portraitAlt": "Ali Kouhfar in a studio portrait against a warm plaster backdrop.",
+    "tile": {
+      "label": "A three-dimensional girih rosette rendered live in WebGL",
+      "hint": "Drag to turn · arrow keys rotate",
+      "fallback": "The 3D relief needs WebGL; a flat rosette is drawn instead."
+    },
     "globe": {
       "kicker": "Inside GeoSphere",
       "title": "One country, two views",
@@ -29,7 +34,12 @@
     "index": "Index",
     "language": "Sprache",
     "close": "Schließen",
-    "portraitAlt": "Ali Kouhfar am Ufer unter einem bedeckten Himmel.",
+    "portraitAlt": "Ali Kouhfar in einem Studioporträt vor einem warmen Putzhintergrund.",
+    "tile": {
+      "label": "Eine dreidimensionale Girih-Rosette, live in WebGL gerendert",
+      "hint": "Ziehen zum Drehen · Pfeiltasten drehen weiter",
+      "fallback": "Das 3D-Relief benötigt WebGL; stattdessen wird eine flache Rosette gezeichnet."
+    },
     "globe": {
       "kicker": "Aus GeoSphere",
       "title": "Ein Land, zwei Ansichten",
@@ -55,7 +65,12 @@
     "index": "فهرست",
     "language": "زبان",
     "close": "بستن",
-    "portraitAlt": "علی کوه‌فر کنار ساحل، زیر آسمانی ابری.",
+    "portraitAlt": "علی کوه‌فر در پرتره‌ای استودیویی برابر پس‌زمینه‌ای گچی.",
+    "tile": {
+      "label": "یک گل‌بند سه‌بعدی گره‌چینی که زنده با WebGL رندر می‌شود",
+      "hint": "برای چرخش بکشید · کلیدهای جهت هم می‌چرخانند",
+      "fallback": "برجسته‌نگار سه‌بعدی به WebGL نیاز دارد؛ به‌جایش یک گل‌بند تخت ترسیم می‌شود."
+    },
     "globe": {
       "kicker": "از دل ژئوسفر",
       "title": "یک کشور، دو نما",

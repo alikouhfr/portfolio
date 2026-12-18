@@ -1,0 +1,98 @@
+.widget {
+  display: grid;
+  gap: 0.55rem;
+  margin-block-start: 1.5rem;
+}
+
+.stage {
+  --chamfer-width: 18px;
+  --chamfer-border: 1px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  block-size: clamp(210px, 24vw, 290px);
+  background: var(--field);
+  border: 1px solid var(--line-strong);
+  overflow: hidden;
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+}
+
+:global(html[dir='rtl']) .stage {
+  clip-path: polygon(18px 0, 100% 0, 100% 100%, 0 100%, 0 18px);
+}
+
+.poster {
+  position: absolute;
+  inline-size: min(62%, 220px);
+  block-size: auto;
+  aspect-ratio: 1;
+  transition: opacity 320ms var(--ease-out);
+}
+
+.poster path {
+  vector-effect: non-scaling-stroke;
+}
+
+.plate {
+  fill: var(--c-night-900);
+  stroke: var(--c-night-800);
+  stroke-width: 1.5;
+}
+
+.star {
+  fill: var(--c-lapis);
+  stroke: var(--c-lapis-bright);
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+}
+
+.inlay {
+  fill: var(--c-saffron);
+  stroke: var(--c-saffron-hi);
+  stroke-width: 1;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  opacity: 0;
+  pointer-events: none;
+  cursor: grab;
+  touch-action: none;
+}
+
+.canvas:active,
+.canvas[data-dragging='true'] {
+  cursor: grabbing;
+}
+
+.stage[data-status='ready'] .canvas {
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 420ms var(--ease-out);
+}
+
+.stage[data-status='ready'] .poster {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.hint {
+  color: var(--muted);
+}
+
+.fallback {
+  max-inline-size: 52ch;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .poster,
+  .canvas {
+    transition: none;
+  }
+}

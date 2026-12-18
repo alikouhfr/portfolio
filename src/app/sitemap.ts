@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next'
-import { LOCALES, SITE_URL } from '@/config/site'
+import { LOCALES, SITE_URL } from '@/shared/config/site'
 
 const sitemap = (): MetadataRoute.Sitemap =>
   LOCALES.map((lang) => ({

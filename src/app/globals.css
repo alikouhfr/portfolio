@@ -4,10 +4,10 @@
    ========================================================================== */
 
 /* Fonts are self-hosted from public/fonts and preloaded per locale over the `Link`
-   response header in src/proxy.ts (Latin pages: Archivo + Literata; Persian: Vazirmatn).
-   Nothing here downloads unless a face is actually used. */
+   response header in src/proxy.ts (Latin pages: Archivo + Instrument Sans + Instrument Serif;
+   Persian: Peyda). Nothing here downloads unless a face is actually used. */
 
-/* Archivo — variable wght + wdth (the stretched display voice) */
+/* Archivo — variable wght + wdth (the structural display voice) */
 @font-face {
   font-family: 'Archivo Web';
   font-style: normal;
@@ -19,46 +19,80 @@
     U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/* Literata — static 400 roman + italic (the reading voice) */
+/* Instrument Sans — variable 400–700, roman + italic (the reading voice) */
 @font-face {
-  font-family: 'Literata Web';
+  font-family: 'Instrument Sans Web';
   font-style: normal;
-  font-weight: 400;
+  font-weight: 400 700;
   font-display: swap;
-  src: url('/fonts/literata-latin.woff2') format('woff2');
+  src: url('/fonts/instrument-sans-latin.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
     U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 @font-face {
-  font-family: 'Literata Web';
+  font-family: 'Instrument Sans Web';
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/instrument-sans-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Instrument Serif — static 400 roman + italic (the surface accent, never body copy) */
+@font-face {
+  font-family: 'Instrument Serif Web';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/instrument-serif-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Instrument Serif Web';
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url('/fonts/literata-italic-latin.woff2') format('woff2');
+  src: url('/fonts/instrument-serif-italic-latin.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
     U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/* Vazirmatn — variable 100–900, Arabic + Latin subsets, Persian pages only */
+/* Peyda (FaNum) — static 400/600/700/800, Arabic + Latin, Persian pages only.
+   Subset to Arabic + Basic Latin with fontTools.subset (see README). */
 @font-face {
-  font-family: 'Vazirmatn Web';
+  font-family: 'Peyda Web';
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 400;
   font-display: swap;
-  src: url('/fonts/vazirmatn-arabic.woff2') format('woff2');
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011,
-    U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E;
+  src: url('/fonts/peyda-regular.woff2') format('woff2');
 }
 
 @font-face {
-  font-family: 'Vazirmatn Web';
+  font-family: 'Peyda Web';
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 600;
   font-display: swap;
-  src: url('/fonts/vazirmatn-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
-    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  src: url('/fonts/peyda-semibold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Peyda Web';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/peyda-bold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Peyda Web';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/peyda-extrabold.woff2') format('woff2');
 }
 
 :root {
@@ -92,7 +126,8 @@
 
   /* type */
   --font-display: 'Archivo Web', ui-sans-serif, system-ui, 'Helvetica Neue', Arial, sans-serif;
-  --font-body: 'Literata Web', Georgia, 'Times New Roman', serif;
+  --font-body: 'Instrument Sans Web', ui-sans-serif, system-ui, 'Helvetica Neue', Arial, sans-serif;
+  --font-accent: 'Instrument Serif Web', Georgia, 'Times New Roman', serif;
 
   --t-display: clamp(3.1rem, 8.6vw, 8.25rem);
   --t-h2: clamp(2.05rem, 4.6vw, 4.25rem);
@@ -315,12 +350,13 @@ p {
 }
 
 /* --------------------------------------------------------------------------
-   Persian: Vazirmatn carries both registers, looser leading, no tracking
+   Persian: Peyda registers; looser leading, no tracking
    -------------------------------------------------------------------------- */
 
 html[lang='fa'] {
-  --font-display: 'Vazirmatn Web', Tahoma, system-ui, sans-serif;
-  --font-body: 'Vazirmatn Web', Tahoma, system-ui, sans-serif;
+  --font-display: 'Peyda Web', Tahoma, system-ui, sans-serif;
+  --font-body: 'Peyda Web', Tahoma, system-ui, sans-serif;
+  --font-accent: 'Peyda Web', Tahoma, system-ui, sans-serif;
 }
 
 html[lang='fa'] body {
@@ -340,7 +376,7 @@ html[lang='fa'] .label {
   text-transform: none;
 }
 
-html[dir='rtl'] .flipRtl {
+html[dir='rtl'] .flip-rtl {
   transform: scaleX(-1);
 }
 
@@ -364,7 +400,7 @@ html[dir='rtl'] .flipRtl {
   line-height: 1.35;
 }
 
-.srOnly {
+.sr-only {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -376,7 +412,7 @@ html[dir='rtl'] .flipRtl {
   border: 0;
 }
 
-.skipLink {
+.skip-link {
   position: fixed;
   inset-block-start: 0.75rem;
   inset-inline-start: 0.75rem;
@@ -392,12 +428,12 @@ html[dir='rtl'] .flipRtl {
   transition: transform var(--dur) var(--ease-out);
 }
 
-.skipLink:focus-visible {
+.skip-link:focus-visible {
   transform: translateY(0);
   outline-color: var(--c-bone);
 }
 
-.inlineLink {
+.inline-link {
   color: var(--accent);
   text-decoration: underline;
   text-decoration-thickness: 1.5px;
@@ -406,8 +442,40 @@ html[dir='rtl'] .flipRtl {
   transition: text-decoration-color var(--dur) var(--ease-out);
 }
 
-.inlineLink:hover {
+.inline-link:hover {
   text-decoration-color: currentColor;
+}
+
+/* Chamfered outline — add .chamfer-frame to a positioned element that cuts one corner with
+   clip-path and draws a border. The clip removes the border along the 45° cut, so a corner
+   square (aligned to the outer border box) paints the missing 1px diagonal stroke above
+   children (e.g. the tile canvas). Override --chamfer-width (default var(--chamfer)),
+   --chamfer-border (border width in px, default 0) and --chamfer-color (default --line-strong). */
+.chamfer-frame::after {
+  content: '';
+  position: absolute;
+  inset-block-start: calc(-1 * var(--chamfer-border, 0px));
+  inset-inline-end: calc(-1 * var(--chamfer-border, 0px));
+  z-index: 2;
+  inline-size: var(--chamfer-width, var(--chamfer));
+  block-size: var(--chamfer-width, var(--chamfer));
+  background: linear-gradient(
+    45deg,
+    transparent calc(50% - 1px),
+    var(--chamfer-color, var(--line-strong)) calc(50% - 1px) 50%,
+    transparent 50%
+  );
+  pointer-events: none;
+}
+
+/* RTL: inset-inline-end already lands on the left edge; only the gradient direction flips. */
+html[dir='rtl'] .chamfer-frame::after {
+  background: linear-gradient(
+    135deg,
+    transparent 50%,
+    var(--chamfer-color, var(--line-strong)) 50% calc(50% + 1px),
+    transparent calc(50% + 1px)
+  );
 }
 
 section[id] {

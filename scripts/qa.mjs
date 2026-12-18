@@ -110,9 +110,15 @@ await settle(page)
 const a11y = await page.evaluate(() => {
   const parse = (color) => {
     const m = color.match(/rgba?\(([^)]+)\)/)
-    if (!m) return [0, 0, 0, 0]
-    const parts = m[1].split(/[,\s/]+/).filter(Boolean).map(Number)
-    return [parts[0], parts[1], parts[2], parts.length > 3 ? parts[3] : 1]
+    if (m) {
+      const parts = m[1].split(/[,\s/]+/).filter(Boolean).map(Number)
+      return [parts[0], parts[1], parts[2], parts.length > 3 ? parts[3] : 1]
+    }
+    const c = color.match(/color\(srgb\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)(?:\s*\/\s*([\d.]+))?\)/)
+    if (c) {
+      return [Number(c[1]) * 255, Number(c[2]) * 255, Number(c[3]) * 255, c[4] === undefined ? 1 : Number(c[4])]
+    }
+    return [0, 0, 0, 0]
   }
   const rgbToHex = (c) => '#' + c.slice(0, 3).map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')
   const lum = (c) => {
@@ -157,14 +163,23 @@ const a11y = await page.evaluate(() => {
     seen.add(el)
     const style = getComputedStyle(el)
     if (style.visibility === 'hidden' || style.display === 'none' || Number(style.opacity) < 0.99) continue
-    if (el.closest('.srOnly, .skipLink, script, style, dialog:not([open])')) continue
+    if (el.closest('.sr-only, .skip-link, script, style, dialog:not([open])')) continue
     if (el.closest('[aria-hidden="true"]')) continue
     const rect = el.getBoundingClientRect()
     if (rect.width === 0 || rect.height === 0) continue
 
     const fg = parse(style.color)
     const face = el.closest('a,button')?.querySelector('[class*="face"]')
-    const bg = face ? blend(parse(getComputedStyle(face).backgroundColor), bgOf(face.parentElement)) : bgOf(el)
+    let bg
+    if (face) {
+      // Ghost buttons paint their chamfered border as the face and the ground as ::after.
+      const inner = parse(getComputedStyle(face, '::after').backgroundColor)
+      const outer = parse(getComputedStyle(face).backgroundColor)
+      const fill = inner[3] > 0 ? inner : outer
+      bg = blend(fill, bgOf(face.parentElement))
+    } else {
+      bg = bgOf(el)
+    }
     const effective = fg[3] < 1 ? blend(fg, bg) : fg
     const cr = ratio(effective, bg)
     const size = parseFloat(style.fontSize)
@@ -192,7 +207,7 @@ const a11y = await page.evaluate(() => {
   }).length
   const buttons = [...document.querySelectorAll('button')]
   const buttonsWithoutName = buttons.filter((b) => !(b.innerText.trim() || b.getAttribute('aria-label'))).length
-  const skip = document.querySelector('a.skipLink')
+  const skip = document.querySelector('a.skip-link')
   return {
     contrastFailures: failures,
     contrastChecked: seen.size,
@@ -372,6 +387,79 @@ const globe = {}
 log('globe', globe)
 
 // ---------------------------------------------------------------------------
+// 4b. lab study: Three.js girih relief — lazy load, ready, keyboard, no-WebGL fallback
+// ---------------------------------------------------------------------------
+const tile = {}
+{
+  const p = await newPage(1440, 900)
+  await p.goto(`${ORIGIN}/en`, { waitUntil: 'networkidle0', timeout: 90000 })
+  await settle(p)
+  tile.beforeScroll = await p.evaluate(() => document.querySelector('#lab [data-status]')?.getAttribute('data-status'))
+  await p.evaluate(() => document.querySelector('#lab [data-status]').scrollIntoView({ block: 'center' }))
+  await new Promise((r) => setTimeout(r, 3500))
+  tile.afterScroll = await p.evaluate(() => {
+    const stage = document.querySelector('#lab [data-status]')
+    const canvas = stage.querySelector('canvas')
+    return {
+      status: stage.getAttribute('data-status'),
+      canvasOpacity: getComputedStyle(canvas).opacity,
+      canvasSize: [canvas.width, canvas.height],
+      label: canvas.getAttribute('aria-label'),
+      gl: Boolean(canvas.getContext('webgl2') ?? canvas.getContext('webgl')),
+    }
+  })
+  await p.evaluate(() => document.querySelector('#lab canvas').focus())
+  await p.keyboard.press('ArrowRight')
+  await new Promise((r) => setTimeout(r, 400))
+  tile.canvasFocused = await p.evaluate(() => document.activeElement.tagName)
+  await p.close()
+
+  const np = await newPage(1440, 900, { noWebgl: true })
+  await np.goto(`${ORIGIN}/en`, { waitUntil: 'networkidle0', timeout: 90000 })
+  await settle(np)
+  await np.evaluate(() => document.querySelector('#lab [data-status]').scrollIntoView({ block: 'center' }))
+  await new Promise((r) => setTimeout(r, 1500))
+  tile.noWebgl = await np.evaluate(() => {
+    const stage = document.querySelector('#lab [data-status]')
+    const canvas = stage.querySelector('canvas')
+    return {
+      status: stage.getAttribute('data-status'),
+      fallbackNote: stage.parentElement.innerText.includes('WebGL'),
+      canvasInert: getComputedStyle(canvas).pointerEvents,
+    }
+  })
+  await np.screenshot({ path: path.join(outDir, 'tile-no-webgl.png') })
+  await np.close()
+}
+log('tile', tile)
+
+// ---------------------------------------------------------------------------
+// 4c. fonts: the right faces are used and actually loaded per locale
+// ---------------------------------------------------------------------------
+const fonts = {}
+{
+  for (const locale of ['en', 'de', 'fa']) {
+    const p = await newPage(1440, 900)
+    await p.goto(`${ORIGIN}/${locale}`, { waitUntil: 'networkidle0', timeout: 90000 })
+    await p.evaluate(() => document.fonts.ready)
+    fonts[locale] = await p.evaluate(() => {
+      const loaded = [...document.fonts]
+        .filter((face) => face.status === 'loaded')
+        .map((face) => `${face.family.replaceAll('"', '')}:${face.weight}`)
+      const pick = (sel) => getComputedStyle(document.querySelector(sel)).fontFamily.split(',')[0]
+      return {
+        body: pick('body'),
+        display: pick('h1, h2'),
+        accent: pick('h1 + p em, h1 + p span:first-child') || null,
+        loaded: [...new Set(loaded)].sort(),
+      }
+    })
+    await p.close()
+  }
+}
+log('fonts', fonts)
+
+// ---------------------------------------------------------------------------
 // 5. rendered content parity: every legacy string expected on the page is in the DOM
 // ---------------------------------------------------------------------------
 const skipKeys = new Set(['meta', 'contact', 'hero', 'selectedWork', 'experience'])
@@ -440,6 +528,7 @@ log('parity', parity)
 const routes = {}
 {
   const p = await newPage(1280, 800)
+  await p.setCacheEnabled(false)
   const visit = async (url) => {
     const res = await p.goto(`${ORIGIN}${url}`, { waitUntil: 'domcontentloaded', timeout: 60000 })
     return { status: res.status(), url: p.url().replace(ORIGIN, '') }

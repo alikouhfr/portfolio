@@ -1,10 +1,10 @@
 import puppeteer from 'puppeteer-core'
 import { mkdir } from 'node:fs/promises'
-import { buildGirih } from '../src/lib/girih'
+import { buildGirih } from '../src/shared/lib/girih'
 import enDict from '../content/dictionary.en.json'
 import deDict from '../content/dictionary.de.json'
 import faDict from '../content/dictionary.fa.json'
-import type { Dictionary, Locale } from '../src/types/content'
+import type { Dictionary, Locale } from '../src/features/portfolio/types'
 
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 const OUT = 'public/og'

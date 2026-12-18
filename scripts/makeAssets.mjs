@@ -3,7 +3,7 @@ import { mkdir } from 'node:fs/promises'
 import path from 'node:path'
 
 const root = process.cwd()
-// Studio master produced by scripts/make-portrait.py from the untouched
+// Studio master produced by scripts/makePortrait.py from the untouched
 // public/images/portrait.png + scripts/assets/portrait-mask.png.
 const source = path.join(root, 'scripts/assets/portrait-studio.jpg')
 const outDir = path.join(root, 'public/images/portrait')

@@ -190,7 +190,7 @@ results in `docs/qa/report.json`.
 - Images: hero has no image (text-only LCP); portrait is a lazy `<picture>` AVIF/WebP/JPG at 560/880 w
   with width/height; posters are static SVGs; CLS 0 on all locales. The studio portrait is a
   derivative of the original shoreline photo (cutout, seamless backdrop, studio key, 4:5 crop) —
-  see `scripts/make-portrait.py`.
+  see `scripts/makePortrait.py`.
 - SEO: per-locale title/description from `meta`, canonical + hreflang + x-default, OpenGraph +
   Twitter cards pointing at regenerated 1200×630 `/og/{locale}.png`, Person JSON-LD (legacy
   structured-data email retained), sitemap with alternates, manifest and new star icons.
@@ -245,8 +245,10 @@ results in `docs/qa/report.json`.
   it first (scaleX(-1)) and then rotating +90° makes a left-pointing arrow, which points **up**
   in RTL (the old FA bug). Saved in `Hero.tsx`: `<Arrow className={styles.down} />`.
 - **Studio portrait**: original photo cut out with a macOS Vision mask and composited onto a
-  warm plaster seamless (`scripts/make-portrait.py` + `scripts/assets/portrait-mask.png`),
+  warm plaster seamless (`scripts/makePortrait.py` + `scripts/assets/portrait-mask.png`),
   exported at 4:5 for the About section; portrait alt copy updated in `content/ui.json`.
 - **Constitution**: `src/features/portfolio` + `src/shared` feature layout with barrels, feature
   types in `types.ts`, shared primitives in `shared/components`, `PropsWithChildren`, explicit
-  return types, component-file purity, no `interface`/`any`/`function`.
+  return types, component-file purity (Person JSON-LD built in `lib/structuredData.ts`), no
+  `interface`/`any`/`function`; scripts use camelCase (`contentDiff.ts`, `makeOg.ts`,
+  `makeAssets.mjs`, `makePortrait.py`, `buildGeo.py`), docs/assets/CSS kebab-case.

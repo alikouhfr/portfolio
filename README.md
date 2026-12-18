@@ -29,7 +29,7 @@ node scripts/qa.mjs    # QA harness against the running app on :3100 (see docs/q
 bun run geo:build      # rebuild public/models/globe.glb + SVG fallbacks from GeoSphere data
 bun run portrait:build # studio portrait master + 560/880 avif/webp/jpg crops (PIL + sharp)
 bun run make:assets    # icons + portrait crops from the studio master (sharp)
-bun run scripts/make-og.ts   # OG cards (bun + puppeteer-core)
+bun run scripts/makeOg.ts     # OG cards (bun + puppeteer-core)
 ```
 
 `next build` also runs TypeScript; there is no separate `tsc` script. Never commit without
@@ -48,13 +48,13 @@ content/                    # the single source of truth for every user-visible 
   geo/featured.json, highlights.json   # 5 countries from GeoSphere's dataset (facts + 2D paths)
 docs/                       # design brief, content diff, QA artefacts (screenshots, Lighthouse, report)
 scripts/
-  build-geo.py  make-og.ts  make-assets.mjs  make-portrait.py  content-diff.ts  qa.mjs
+  buildGeo.py  makeOg.ts  makeAssets.mjs  makePortrait.py  contentDiff.ts  qa.mjs
   assets/                    # portrait-mask.png (vision mask) + portrait-studio.jpg (studio master)
 public/
   models/globe.glb           # ~194 KB: sphere + graticule + simplified country lines + 5 highlight nodes
   geo/globe-still.svg, world-2d.svg   # static fallbacks (also the 2D map)
   fonts/                     # archivo-latin, instrument-{sans,serif}(-italic)-latin, peyda-{regular,semibold,bold,extrabold}
-  images/portrait.png        # untouched original photo (source for make-portrait.py)
+  images/portrait.png        # untouched original photo (source for makePortrait.py)
   images/portrait/portrait-{560,880}.{avif,webp,jpg}   # studio portrait crops
   og/{en,de,fa}.png, icons/*, icon.svg
 src/
@@ -67,7 +67,7 @@ src/
   features/portfolio/        # the one feature: everything the page needs (Constitution Article III)
     components/chrome/       # SiteChrome (rail + mobile bar + <dialog> index), SiteFooter, LocalClock, CopyEmail
     components/sections/     # Hero, Capabilities, Work, GlobeStudy, Experience, Lab, GirihTile, Approach, Contact
-    lib/                     # content.ts (loaders), globe.ts (GeoSphere scene), tile.ts (girih relief), nav.ts
+    lib/                     # content.ts (loaders), structuredData.ts (Person JSON-LD), nav.ts, globe.ts, tile.ts
     types.ts                 # all feature types: content models + component props
     index.ts                 # public barrel — app routes import only from '@/features/portfolio'
   shared/                    # design-system primitives + generic helpers (no feature awareness)
@@ -191,16 +191,16 @@ Details and justifications: `docs/design-brief.md` → "Motion + 3D inventory".
 - Section notes (Work / Experience / Approach) wrap their text in a `<span>` with
   `max-inline-size: 72ch`, so the top hairline spans the full column while the text stays
   measurable.
-- Portrait: `scripts/make-portrait.py` composites the original `public/images/portrait.png`
+- Portrait: `scripts/makePortrait.py` composites the original `public/images/portrait.png`
   with `scripts/assets/portrait-mask.png` (macOS Vision person mask) onto a warm plaster seamless
-  and writes `scripts/assets/portrait-studio.jpg` (2400×3000); `scripts/make-assets.mjs` derives
+  and writes `scripts/assets/portrait-studio.jpg` (2400×3000); `scripts/makeAssets.mjs` derives
   the 560/880 avif/webp/jpg crops from it. Re-run both after changing the source photo or mask.
   The mask was produced with `VNGeneratePersonSegmentationRequest` (accurate).
-- `scripts/build-geo.py` reads GeoSphere from `../geosphere/...` (run `bun run geo:build`). It
+- `scripts/buildGeo.py` reads GeoSphere from `../geosphere/...` (run `bun run geo:build`). It
   rewrites `public/models/globe.glb`, `public/geo/*.svg` and `content/geo/*.json`; keep the
   palette hexes in the script in sync with globals.css.
-- OG cards and icons are committed artefacts: re-run `bun run scripts/make-og.ts` and
-  `node scripts/make-assets.mjs` after changing copy or the star mark.
+- OG cards and icons are committed artefacts: re-run `bun run scripts/makeOg.ts` and
+  `node scripts/makeAssets.mjs` after changing copy or the star mark.
 - Content rules: `content/*.json` is never edited by hand for wording fixes; `docs/content-diff.md`
   and `scripts/qa.mjs` (parity section) will catch drift.
 - `scripts/qa.mjs` resolves contrast for buttons by reading the `[class*="face"]` layer (and its

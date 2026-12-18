@@ -5,7 +5,7 @@ featured-country facts for the portfolio's 3D moment.
 Source data: the GeoSphere project's country dataset (REST Countries baked
 facts + Natural Earth boundaries). Run from the repo root:
 
-    python3 scripts/build-geo.py --geo /path/to/geosphere/public/data/countries.geo.json \
+    python3 scripts/buildGeo.py --geo /path/to/geosphere/public/data/countries.geo.json \
         --baked /path/to/geosphere/src/assets/data/countries.baked.json
 """
 import argparse
@@ -247,7 +247,7 @@ def build_glb(parts, path):
 
     blob = b''.join(bin_parts)
     gltf = {
-        'asset': {'version': '2.0', 'generator': 'portfolio/build-geo.py'},
+        'asset': {'version': '2.0', 'generator': 'portfolio/buildGeo.py'},
         'extensionsUsed': ['KHR_materials_unlit'],
         'scene': 0,
         'scenes': [{'name': 'GeoSphere', 'nodes': list(range(len(nodes)))}],

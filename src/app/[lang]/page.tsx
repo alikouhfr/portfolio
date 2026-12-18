@@ -11,6 +11,7 @@ import {
   SiteChrome,
   SiteFooter,
   Work,
+  buildPersonSchema,
   buildSectionLinks,
   getDictionary,
   getExperience,
@@ -24,11 +25,7 @@ import {
   LINKEDIN_URL,
   LOCALES,
   OG_LOCALES,
-  SITE_CITY,
-  SITE_COUNTRY,
-  SITE_NAME,
   SITE_URL,
-  STRUCTURED_EMAIL,
   TIME_ZONE,
   isLocale,
 } from '@/shared/config/site'
@@ -87,22 +84,7 @@ const HomePage = async ({ params }: PageProps): Promise<ReactElement> => {
   const projects = getProjects(locale)
   const companies = getExperience(locale)
   const links = buildSectionLinks(dict)
-
-  const person = {
-    '@context': 'https://schema.org',
-    '@type': 'Person',
-    name: SITE_NAME,
-    jobTitle: dict.meta.title,
-    description: dict.meta.description,
-    url: `${SITE_URL}/${locale}`,
-    email: `mailto:${STRUCTURED_EMAIL}`,
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: SITE_CITY,
-      addressCountry: SITE_COUNTRY,
-    },
-    sameAs: [GITHUB_URL, LINKEDIN_URL],
-  }
+  const person = buildPersonSchema(dict, locale)
 
   return (
     <>

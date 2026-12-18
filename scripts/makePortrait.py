@@ -8,9 +8,9 @@ Inputs (committed):
 
 Output:
   scripts/assets/portrait-studio.jpg  2150x2688 (4:5) studio composite;
-                                      scripts/make-assets.mjs derives 560/880 avif/webp/jpg.
+                                      scripts/makeAssets.mjs derives 560/880 avif/webp/jpg.
 
-Run: python3 scripts/make-portrait.py
+Run: python3 scripts/makePortrait.py
 """
 from pathlib import Path
 

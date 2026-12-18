@@ -7,10 +7,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint src --max-warnings=0",
-    "content:diff": "bun run scripts/content-diff.ts",
-    "geo:build": "python3 scripts/build-geo.py --geo ../geosphere/public/data/countries.geo.json --baked ../geosphere/src/assets/data/countries.baked.json --root .",
-    "make:assets": "node scripts/make-assets.mjs",
-    "portrait:build": "python3 scripts/make-portrait.py && node scripts/make-assets.mjs"
+    "content:diff": "bun run scripts/contentDiff.ts",
+    "geo:build": "python3 scripts/buildGeo.py --geo ../geosphere/public/data/countries.geo.json --baked ../geosphere/src/assets/data/countries.baked.json --root .",
+    "make:assets": "node scripts/makeAssets.mjs",
+    "portrait:build": "python3 scripts/makePortrait.py && node scripts/makeAssets.mjs"
   },
   "dependencies": {
     "next": "^16.1.6",

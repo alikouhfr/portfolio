@@ -381,7 +381,6 @@ const globe = {}
       canvasInert: getComputedStyle(canvas).pointerEvents,
     }
   })
-  await np.screenshot({ path: path.join(outDir, 'globe-no-webgl.png') })
   await np.close()
 }
 log('globe', globe)
@@ -428,7 +427,6 @@ const tile = {}
       canvasInert: getComputedStyle(canvas).pointerEvents,
     }
   })
-  await np.screenshot({ path: path.join(outDir, 'tile-no-webgl.png') })
   await np.close()
 }
 log('tile', tile)

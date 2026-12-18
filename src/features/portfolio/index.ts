@@ -8,6 +8,7 @@ export { Work } from './components/sections/Work'
 export { SiteChrome } from './components/chrome/SiteChrome'
 export { SiteFooter } from './components/chrome/SiteFooter'
 export { buildSectionLinks } from './lib/nav'
+export { buildPersonSchema } from './lib/structuredData'
 export {
   getDictionary,
   getExperience,
@@ -34,6 +35,7 @@ export type {
   Locale,
   LocaleLayoutProps,
   PageProps,
+  PersonSchema,
   Project,
   ServiceLink,
   SiteChromeProps,

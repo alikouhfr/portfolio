@@ -198,6 +198,22 @@ export type PageProps = {
   params: Promise<{ lang: string }>
 }
 
+export type PersonSchema = {
+  '@context': string
+  '@type': string
+  name: string
+  jobTitle: string
+  description: string
+  url: string
+  email: string
+  address: {
+    '@type': string
+    addressLocality: string
+    addressCountry: string
+  }
+  sameAs: Array<string>
+}
+
 export type LocaleLayoutProps = PropsWithChildren<{
   params: PageProps['params']
 }>

@@ -99,11 +99,11 @@ Each record: `id`, `link?`, `cover`, `scope`, `visibility`, `stack[]` and `copy`
 | --- | --- |
 | `public/images/portrait.png` | kept untouched (3024×4032 source) |
 | `scripts/assets/portrait-mask.png` | **new** — macOS Vision person mask (1512×2016) of `portrait.png` |
-| `scripts/assets/portrait-studio.jpg` | **new** — 2400×3000 studio master (`scripts/make-portrait.py`: cutout on plaster seamless, warm key, chin shadow, 4:5 crop) |
+| `scripts/assets/portrait-studio.jpg` | **new** — 2400×3000 studio master (`scripts/makePortrait.py`: cutout on plaster seamless, warm key, chin shadow, 4:5 crop) |
 | `public/images/portrait/portrait-{560,880}.{avif,webp,jpg}` | **new** crops from the studio master (sharp; 4:5) |
-| `public/og/{en,de,fa}.png` | **new** 1200×630 cards generated from the new design (`scripts/make-og.ts`) |
-| `public/icons/*`, `src/app/icon.svg`, `src/app/apple-icon.png` | **new** eight-point star mark (`scripts/make-assets.mjs`) |
-| `public/models/globe.glb` | **new** ~194 KB — built from GeoSphere's country dataset (`scripts/build-geo.py`) |
+| `public/og/{en,de,fa}.png` | **new** 1200×630 cards generated from the new design (`scripts/makeOg.ts`) |
+| `public/icons/*`, `src/app/icon.svg`, `src/app/apple-icon.png` | **new** eight-point star mark (`scripts/makeAssets.mjs`) |
+| `public/models/globe.glb` | **new** ~194 KB — built from GeoSphere's country dataset (`scripts/buildGeo.py`) |
 | `public/geo/globe-still.svg`, `public/geo/world-2d.svg` | **new** static globe + 2D map from the same data |
 | legacy project-cover SVGs, old OG cards, old fonts, portrait beach crop | removed with the retired design (recoverable from `main`) |
 
